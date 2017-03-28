@@ -3,7 +3,7 @@
 1. [Why use the Grid Garage Toobox?](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Why-use-the-Grid-Garage-Toolbox%3F)
 2. [Using the Grid Garage Tools](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Using-the-Grid-Garage-Tools)
     1. [Adding Grid Garage to the ArcMap ArcToolbox](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Adding-Grid-Garage-to-the-ArcMap-ArcToolbox)
-    2. How does Grid Garage work?
+    2. [How does Grid Garage work?](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/How-does-Grid-Garage-work%3F)
     3. Input and output tables
     4. Geodata outputs
     5. Setting up the Geoprocessing Environment
