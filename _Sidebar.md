@@ -1,5 +1,5 @@
 [Acknowledgements](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Acknowledgements)
-1. [Why use the Grid Garage Toobox?](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Why-use-the-Grid-Garage-Toobox%3F)
+1. [Why use the Grid Garage Toobox?](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Why-use-the-Grid-Garage-Toolbox%3F)
 2. Using the Grid Garage Tools
     1. Adding Grid Garage to the ArcMap ArcToolbox
     2. How does Grid Garage work?
