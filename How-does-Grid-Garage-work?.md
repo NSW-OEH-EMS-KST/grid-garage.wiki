@@ -8,9 +8,9 @@ Other Required Tool Input Parameters
 Optional Input Parameters
 Output Table(s)
 
-All tools require an input table that contains a list of file paths to each of the geodata items you want processed by the Grid Garage tool.  You need to select the field from the input table that contains the geodata file path, as shown below.
+All tools require an input table that contains a list of file paths to each of the geodata items you want processed by the Grid Garage tool. **The default field for the geodata item to be processed is "geodata". **If this field is not present or you wish to use another field you will need to select the field from the input table that contains the geodata file path. Almost all tools also require an Output Workspace to be specified as well as a Result table name. An example is shown below.
 
-![Specifying the input table (‘Table of Geodata’ in this case) and ‘Results [table] location’ which will show you result records](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/blob/master/img/ggf3.png)_Specifying the input table (‘Table of Geodata’ in this case) and ‘Results [table] location’ which will show you result records_
+![Specifying tool parameters](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/blob/master/img/ggf3.png)_Specifying tool parameters_
 
 The first input table is usually generated using the ‘Geodata > Search’ tool, described on page 40.  
 All the tools, with the exception of the ‘Geodata > Display’ tool, generate a ‘Results Table’ when they execute. This table contains a ‘Geodata’ field containing the output path of the data processed and other information depending on the tool.  Any Results Table can be used as an input table for the other Grid Garage tools.  Figure 3 shows where you specify the input table (‘Table of Geodata’) containing the inputs, or geodata, to be processed (copied in this case) and the location for the output files and Results Table (‘Output Workspace’) as well as the Results Table Name. 
