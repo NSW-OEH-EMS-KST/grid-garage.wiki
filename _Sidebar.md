@@ -9,8 +9,6 @@
     5. [Setting up the Geoprocessing Environment](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Setting-up-the-Geoprocessing-Environment)
     6. [Dealing with errors and crashes](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Dealing-with-errors-and-crashes)
 3. Using Grid Garage tools in ArcGIS ModelBuilder
-    1. Overview
-    2. Linking multiple Grid Garage tools
 4. Tutorials
     1. Sample geodata
     2. Tutorial 1: Basic use of Grid Garage tools
