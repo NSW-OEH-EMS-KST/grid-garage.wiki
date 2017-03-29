@@ -10,7 +10,7 @@
     6. [Dealing with errors and crashes](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Dealing-with-errors-and-crashes)
 3. [Using Grid Garage tools in ArcGIS ModelBuilder](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Using-Grid-Garage-tools-in-ArcGIS-ModelBuilder)
 4. [Tutorials](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Tutorials)
-    1. Sample geodata
+    1. [Sample geodata](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Sample-geodata)
     2. Tutorial 1: Basic use of Grid Garage tools
 5. Summary of Grid Garage Tools
 6. Technical documentation for Grid Garage tools
