@@ -4,7 +4,7 @@ An example is shown below.
 
 ![Specifying tool parameters](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/blob/master/img/ggf3.png)_Specifying tool parameters_
 
-The first input table is usually generated using the ‘Geodata > Search’ tool, described on page 40.
+An initial input table is often generated using the ‘Geodata > Search’ or 'Geodata > Select' tools.
 
 All the tools, with the exception of the ‘Geodata > Display’ tool, generate a ‘Results Table’ when they execute. This table contains a ‘Geodata’ field containing the output path of the data processed and other information depending on the tool.  Any Results Table can be used as an input table for the other Grid Garage tools.  
 
