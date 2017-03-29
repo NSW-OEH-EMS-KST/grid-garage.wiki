@@ -6,7 +6,7 @@
     2. [How does Grid Garage work?](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/How-does-Grid-Garage-work%3F)
     3. [Input and output tables](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Input-and-output-tables)
     4. [Geodata outputs](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Geodata-outputs)
-    5. Setting up the Geoprocessing Environment
+    5. [Setting up the Geoprocessing Environment](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Setting-up-the-Geoprocessing-Environment)
     6. Dealing with errors and crashes
 3. Using Grid Garage tools in ArcGIS ModelBuilder
     1. Overview
