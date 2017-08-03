@@ -29,7 +29,7 @@
     2. [[Geodata Tools|Geodata Tools]]
         1. [[Compare Extents|Geodata Tools Compare Extents]]
         2. [[Copy|Geodata Tools Copy]]
-        3. [[Delete|Geodata  Tools Delete]]
+        3. [[Delete|Geodata Tools Delete]]
         4. [[Describe|Geodata Tools Describe]]
         5. [[Display|Geodata Tools Diplay]]
         6. [[Generate Names|Geodata Tools Generate Names]]
