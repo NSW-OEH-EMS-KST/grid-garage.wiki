@@ -21,12 +21,12 @@
 5. [[Summary of Grid Garage Tools|Summary of Grid Garage Tools]]
 
 6. [[Technical documentation for Grid Garage tools|Technical documentation for Grid Garage tools]]
-    1. Feature Tools
+    1. [[Feature Tools|Feature Tools]]
         1. [[Clip|Feature Tools Feature Clip]]
         2. [[Copy|Feature Tools Feature Copy]]
         3. [[Feature to Raster|Feature Tools Feature to Raster]]
         4. [[Polygon to Raster|Feature Tools Polygon to Raster]]
-    2. Geodata Tools
+    2. [[Geodata Tools|Geodata Tools]]
         1. [[Compare Extents|Geodata Tools Compare Extents]]
         2. [[Copy|Geodata Tools Copy]]
         3. [[Delete|Geodata  Tools Delete]]
@@ -37,7 +37,7 @@
         8. [[Rename|Geodata Tools Rename]]
         9. [[Search|Geodata Tools Search]]
         10. [[Select|Geodata Tools Select]]
-    3. Metadata Tools
+    3. [[Metadata Tools|Metadata Tools]]
         1. [[Audit|MetadataTools Audit]]
         2. [[Create Tips Table|Metadata Tools Create Tips]]
         3. [[Export Metadata|Metadata Tools Export Metadata]]
@@ -45,7 +45,7 @@
         5. [[Get IAR ID from XML|Metadata Tools Get IAR ID from XML]]
         6. [[Import Metadata|Metadata Tools Import Metadata]]
         7. [[Import Tip Files to Table|Metadata Tools Import Tip Files to Table]]
-    4. Raster Tools
+    4. [[Raster Tools|Raster Tools]]
         1. [[Aggregate|Raster Tools Aggregate]]
         2. [[Band Properties|Raster Tools Band Properties]]
         3. [[Block Statistics|Raster Tools Block Statistics]]
