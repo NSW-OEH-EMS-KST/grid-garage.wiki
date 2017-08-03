@@ -1,3 +1,6 @@
+
+<a href="http://desktop.arcgis.com/en/arcmap/10.3/tools/analysis-toolbox/clip.htm" target="_blank">ESRI Help for the ‘Clip (Analysis)’ tool</a>
+
 ### [[Feature Tools|Feature Tools]]
 1. The [[Feature > Clip|Feature Tools Feature Clip]] tool cuts out a piece of one feature class using one or more of the features in another feature class as a cookie cutter. This is particularly useful for creating a new feature class, also referred to as study area or area of interest (AOI), which contains a geographic subset of another, larger feature class. For more detailed help see [ESRI Help for the ‘Clip (Analysis)’ tool](http://desktop.arcgis.com/en/arcmap/10.3/tools/analysis-toolbox/clip.htm).
 2. The [[Feature > Copy|Feature Tools Feature Copy]] copies features from the input feature class or layer to a new feature class. If the input is a layer which has a selection, only the selected features will be copied. If the input is a geodatabase feature class or shapefile, all features will be copied.  See ESRI Help for the ‘Copy (Analysis)’ tool.
