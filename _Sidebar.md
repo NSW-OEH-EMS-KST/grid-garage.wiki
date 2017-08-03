@@ -55,7 +55,7 @@
         7. [[Copy|RasterTools-Copy]]
         8. [[Lookup by Table|RasterTools-Lookup-by-Table]]
         9. [[Reclass by Table|RasterTools-Reclass-by-Table]]
-        10 [[Reproject|RasterTools-Reproject]]
+        10. [[Reproject|RasterTools-Reproject]]
         11. [[Resample|RasterTools-Resample]]
         12. [[Set NoData Value|RasterTools-Set-NoData-Value]]
         13. [[Set Value to Null|RasterTools-Set-Value-to-Null]]
