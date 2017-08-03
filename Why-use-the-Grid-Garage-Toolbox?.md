@@ -1,5 +1,5 @@
 <img align="right" src="https://github.com/NSW-OEH-EMS-KST/grid-garage-3/blob/master/img/ggf1.png">
-The OEH ArcGIS Grid Garage Toolbox (Grid Garage) will help you undertake the Geographic Information System (GIS) tasks required to process GIS data (geodata) into a standard, spatially aligned format.  This format is required by most, grid or raster, spatial modelling tools such as the Multi-criteria Analysis Shell for Spatial Decision Support (MCAS-S). For more information about MCAS-S and to download the software follow this link to the
+The OEH ArcGIS Grid Garage Toolbox (Grid Garage) will help you undertake the Geographic Information System (GIS) tasks required to process GIS data (geodata) into a standard, spatially aligned format.  This format is required by most, grid or raster, spatial modelling tools such as the Multi-criteria Analysis Shell for Spatial Decision Support (MCAS-S). For more information about MCAS-S and to download the software follow this link:
 
 [ABARES MCAS-S home page](http://www.agriculture.gov.au/abares/aclump/multi-criteria-analysis/).
 
