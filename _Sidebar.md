@@ -15,7 +15,7 @@
     1. [Sample geodata](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Sample-geodata)
     2. Tutorial 1: Basic use of Grid Garage tools
 5. Summary of Grid Garage Tools
-6. Technical documentation for Grid Garage tools
+6. [[Technical documentation for Grid Garage tools|Technical-documentation-for-Grid-Garage-tools]]
     1. Feature Tools
         1. Feature > Clip
         2. Feature > Copy
