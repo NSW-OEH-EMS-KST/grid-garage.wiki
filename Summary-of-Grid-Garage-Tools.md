@@ -25,27 +25,28 @@ Note that this tool compares the extent, or the bounding rectangle, of the two g
 10. The [[Geodata > Select|Geodata Tools Select]] tool allows you to build a new geodata input table by browsing to and manually selecting individual geodata items to include in the table. The tool will not search sub-folders like the ‘Geodata > Search tool does.
 
 ### [[Metadata Tools|Metadata Tools]]
-        1. [[Audit|MetadataTools Audit]]
-        2. [[Create Tips Table|Metadata Tools Create Tips]]
-        3. [[Export Metadata|Metadata Tools Export Metadata]]
-        4. [[Export tips|Metadata Tools Export tips]]
-        5. [[Get IAR ID from XML|Metadata Tools Get IAR ID from XML]]
-        6. [[Import Metadata|Metadata Tools Import Metadata]]
-        7. [[Import Tip Files to Table|Metadata Tools Import Tip Files to Table]]
+1. The [[Metadata > Audit|MetadataTools Audit]] tool...
+2. The [[Metadata > Create Tips Table|Metadata Tools Create Tips]] tool...
+3. The [[Metadata > Export Metadata|Metadata Tools Export Metadata]] tool...
+4. The [[Metadata > Export tips|Metadata Tools Export tips]] tool...
+5. The [[Metadata > Get IAR ID from XML|Metadata Tools Get IAR ID from XML]] tool...
+6. The [[Metadata > Import Metadata|Metadata Tools Import Metadata]] tool...
+7. The [[Metadata > Import Tip Files to Table|Metadata Tools Import Tip Files to Table]] tool...
+
 ### [[Raster Tools|Raster Tools]]
-        1. [[Aggregate|Raster Tools Aggregate]]
-        2. [[Band Properties|Raster Tools Band Properties]]
-        3. [[Block Statistics|Raster Tools Block Statistics]]
-        4. [[Build Attribute Table|Raster Tools Build Attribute Table]]
-        5. [[Calculate Statistics|Raster Tools Calculate Statistics]]
-        6. [[Clip|Raster Tools Clip]]
-        7. [[Copy|Raster Tools Copy]]
-        8. [[Lookup by Table|Raster Tools Lookup by Table]]
-        9. [[Reclass by Table|Raster Tools Reclass by Table]]
-        10. [[Reproject|Raster Tools Reproject]]
-        11. [[Resample|Raster Tools Resample]]
-        12. [[Set NoData Value|Raster Tools Set NoData Value]]
-        13. [[Set Value to Null|Raster Tools Set Value to Null]]
-        14. [[Transform|Raster Tools Transform]]
-        15. [[Tweak Values|Raster Tools Tweak Values]]
-        16. [[Values at Points|Raster Tools Values at Points]]
+1. The [[Raster > Aggregate|Raster Tools Aggregate]] tool is used to generate reduced-resolution versions of rasters, that is, from small to larger pixels. Each output cell contains the Sum, Minimum, Maximum, Mean, or Median of the input cells that are encompassed by the extent of that cell. The tool uses the standard ArcGIS ‘Aggregate (Spatial Analysis)’ tool. For more detailed help see ESRI Help for the ‘Aggregate (Spatial Analyst)’ tool (ArcGIS 10.4).
+2. The [[Raster > Band Properties|Raster Tools Band Properties]] tool...
+3. The [[Raster > Block Statistics|Raster Tools Block Statistics]] tool Partitions the input into non-overlapping blocks and calculates the statistic of the values within each block. The value is assigned to all of the cells in each block in the output. This is illustrated in Figure 13 below. If the data type of the input raster is floating point then only a subset of the statistics will be available (MEAN, MAXIMUM, MINIMUM, RANGE, STD and SUM. For more detailed help see ESRI Help for the ‘Block Statistics (Spatial Analyst)’ tool..
+4. The [[Raster > Build Attribute Table|Raster Tools Build Attribute Table]] tool builds the raster attribute table (RAT) for raster feature classes that do not have one. The tool uses the standard ArcGIS ‘Build Raster Attribute Table (Data Management)’ tool. For more detailed help see ESRI Help for the ‘Build Raster Attribute Table’ Tool in the Data Management Toolbox (ArcGIS 10.4).
+5. The [[Raster > Calculate Statistics|Raster Tools Calculate Statistics]] tool calculates statistics for raster geodata which allows ArcMap to properly stretch and symbolize raster geodata for display. The tool uses the standard ArcGIS ‘Calculate Statistics (Raster)’ tool. For more detailed help see ESRI Help for the ‘Calculate Statistics’ in the Raster Toolbox (ArcGIS 10.4).
+6. The [[Raster > Clip|Raster Tools Clip]] tool clips out a subset of a larger raster geodata based on either a bounding extent or a polygon feature. The tool uses the standard ArcGIS ‘Clip (Raster)’ tool. For more detailed help see ESRI Help for the ‘Clip (Raster)’ tool (10.4).
+7. The [[Raster > Copy|Raster Tools Copy]] tool copies raster geodata to a new location.  It also allows you to change some of the format/attributes of the raster geodata when copying. For more detailed help see ESRI Help for the ‘Copy Raster (Data Management)’ tool.
+8. The [[Raster > Lookup by Table|Raster Tools Lookup by Table]] tool creates multiple rasters by looking up values found in another field in the table of the input raster. For more detailed help see ESRI Help for the ‘Lookup (Raster)’ tool (10.4).
+9. The [[Raster > Reclass by Table|Raster Tools Reclass by Table]] tool Reclassifies (or changes) the values of the input cells of a raster using a remap table.The tool uses the standard ArcGIS ‘Reclass by Table (Spatial Analyst)’ tool. For more detailed help see ESRI Help for the ‘Reclass by Table (Spatial Analyst)’ tool (ArcGIS 10.4).
+10. The [[Raster > Reproject|Raster Tools Reproject]] tool transforms raster geodata from one projection to another. The tool uses the standard ArcGIS ‘Project Rasters (Data Management)’ tool. For more detailed help see ESRI Help for the ‘Project Rasters (Data Management)’ tool.
+11. The [[Raster > Resample|Raster Tools Resample]] tool alters the raster geodata by changing the cell size and resampling method. The tool uses the standard ArcGIS Resample (Data Management) tool. For more detailed help see ESRI Help for the ‘Resample (Data Management)’ tool (ArcGIS 10.4).
+12. The [[Raster > Set NoData Value|Raster Tools Set NoData Value]] tool replaces all ‘NoData’ pixels with a user-defined value. The tool uses the standard ArcGIS ‘Copy (Data Management)’ tool. For more detailed help see ESRI Help for the ‘Change NoData cells to a value’.
+13. The [[Raster > Set Value to Null|Raster Tools Set Value to Null]] tool replaces a user defined value to Null or ‘NoData’.  The tool uses the standard ArcGIS ‘Copy Raster (Data Management)’ tool. For more detailed help see ESRI Help for the ‘Setting Values to NoData with Set Null’.
+14. The [[Raster > Transform|Raster Tools Transform]] tool applies simple transformations to the raster geodata values. Options include: Standardise, Stretch, Normalise, Log, Square root and Invert. For more detailed help see ESRI Help for the ‘Extract Values To Table’.
+15. The [[Raster > Tweak Values|Raster Tools Tweak Values]] tool is used to tweak, or change, raster values. The changes can be restricted to a smaller range of values by applying a floor and ceiling, be scaled, translated and also converted to integer data type.  The changes to the pixel values are undertaken in the order they’re presented in the tool, ie. 1) Rescaling between a floor and ceiling, 2) Scale Factor, 3) Constant Shift and 4) Integerise. 
+16. The [[Raster > Values at Points|Raster Tools Values at Points]] tool reports on the values of pixels under each point in the Feature Dataset for each raster grid in the ‘Table of Rasters’ table. The values are written to the output results table. For more detailed ESRI Help see 'Extract Values To Table'.
