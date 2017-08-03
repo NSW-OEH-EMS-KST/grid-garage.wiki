@@ -2,13 +2,13 @@ If a processing action fails the tool will generate a _Fail Table_ which has the
 
 You can then use the Fail Table as input into other Grid Garage tools to diagnose the problem or try a different approach to processing the geodata.
 
+_Figure X. Fail table generated when the ‘Geodata > Copy’ tool could not copy some of the input geodata items_
 ![Fail table generated when the ‘Geodata > Copy’ tool could not copy some of the input geodata items](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/blob/master/img/ggf6.png)
-_Fail table generated when the ‘Geodata > Copy’ tool could not copy some of the input geodata items_
 
-We have also found that sometimes when a tool crashes or causes fatal errors one solution is to create a new ArcMap project (mxd) and try the operation again. _Or just close ArcGIS down and re-open the project before trying again. _
+We have also found that sometimes when a tool crashes or causes fatal errors one solution is to create a new ArcMap project (mxd) and try the operation again. Or just close ArcGIS down and re-open the project before trying again.
 
 If you are still having problems running the tools please report the issue to Tom Barrett (tom.barrett@environment.nsw.gov.au).
 
-To help us diagnose and fix any bugs could you please send the ‘gg3.log’ file, the location of which is reported in the ‘Results’ window. Access the Results window by selecting the ‘Geoprocessing > Results’ menu item in ArcMap.
+To help us diagnose and fix any bugs could you please send the ‘gg3.log’ file, the location of which is reported in the ‘Results’ window (see Figure X below). Access the Results window by selecting the ‘Geoprocessing > Results’ menu item in ArcMap.
 
-- [ ] Refer users to github issue?
+**_Figure X. Location of the ‘gg3.log’ file is reported in the Results window._**
