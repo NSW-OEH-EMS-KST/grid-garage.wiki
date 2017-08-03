@@ -1,4 +1,4 @@
-[[Home|grid garage 3/wiki]]
+[[Home|Home]]
 
 [[Acknowledgements|Acknowledgements]]
 
