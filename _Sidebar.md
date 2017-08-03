@@ -63,9 +63,9 @@
         15. [[Tweak Values|RasterTools-Tweak-Values]]
         16. [[Values at Points|RasterTools-Values-at-Points]]
 
-7 [[Other tips – Generating a metadata file from ArcGIS geodata|Other-tips]]
+7. [[Other tips – Generating a metadata file from ArcGIS geodata|Other-tips]]
 
-8 [[Glossary of terms|Glossary-of-terms]]
+8. [[Glossary of terms|Glossary-of-terms]]
 
-9 [[Known issues and bugs|Known-issues-and-bugs]]
+9. [[Known issues and bugs|Known-issues-and-bugs]]
 
