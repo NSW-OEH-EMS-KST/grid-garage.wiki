@@ -1,21 +1,21 @@
-[Home](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki)
+[[Home|grid-garage-3/wiki]]
 
-[Acknowledgements](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Acknowledgements)
+[[Acknowledgements|Acknowledgements]]
 
-1. [Why use the Grid Garage Toobox?](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Why-use-the-Grid-Garage-Toolbox%3F)
+1. [[Why use the Grid Garage Toobox?|Why-use-the-Grid-Garage-Toolbox%3F]]
 
-2. [Using the Grid Garage Tools](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Using-the-Grid-Garage-Tools)
-    1. [Adding Grid Garage to the ArcMap ArcToolbox](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Adding-Grid-Garage-to-the-ArcMap-ArcToolbox)
-    2. [How does Grid Garage work?](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/How-does-Grid-Garage-work%3F)
-    3. [Input and output tables](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Input-and-output-tables)
-    4. [Geodata outputs](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Geodata-outputs)
-    5. [Setting up the Geoprocessing Environment](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Setting-up-the-Geoprocessing-Environment)
-    6. [Dealing with errors and crashes](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Dealing-with-errors-and-crashes)
+2. [[Using the Grid Garage Tools|Using-the-Grid-Garage-Tools]]
+    1. [[Adding Grid Garage to the ArcMap ArcToolbox|Adding-Grid-Garage-to-the-ArcMap-ArcToolbox]]
+    2. [[How does Grid Garage work?|How-does-Grid-Garage-work%3F]]
+    3. [[Input and output tables|Input-and-output-tables]]
+    4. [[Geodata outputs|Geodata-outputs]]
+    5. [[Setting up the Geoprocessing Environment|Setting-up-the-Geoprocessing-Environment]]
+    6. [[Dealing with errors and crashes|Dealing-with-errors-and-crashes]]
 
-3. [Using Grid Garage tools in ArcGIS ModelBuilder](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Using-Grid-Garage-tools-in-ArcGIS-ModelBuilder)
+3. [[Using Grid Garage tools in ArcGIS ModelBuilder|Using-Grid-Garage-tools-in-ArcGIS-ModelBuilder]]
 
-4. [Tutorials](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Tutorials)
-    1. [Sample geodata](https://github.com/NSW-OEH-EMS-KST/grid-garage-3/wiki/Sample-geodata)
+4. [[Tutorials|Tutorials]]
+    1. [[Sample geodata|Sample-geodata]]
     2. [[Tutorial 1: Basic use of Grid Garage tools|Tutorial-1-Basic-use-of-Grid-Garage-tools]]
 
 5. [[Summary of Grid Garage Tools|Summary-of-Grid-Garage-Tools]]
