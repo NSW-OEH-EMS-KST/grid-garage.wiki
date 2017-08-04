@@ -1,1 +1,1 @@
-EMPTY
+This tool inspects all input geodata and reports on the geodata properties such as geodata type, extent, projection, gird cell size, etc.. For a full description of these parameters see the Grid Garage User Manual and [ESRI Help for reporting on dataset properties](http://desktop.arcgis.com/en/arcmap/10.3/analyze/arcpy-functions/dataset-properties.htm).
