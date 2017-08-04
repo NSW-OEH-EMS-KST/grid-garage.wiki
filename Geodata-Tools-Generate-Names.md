@@ -1,1 +1,1 @@
-EMPTY
+This tool provides a first stage in safely renaming datasets according to a set pattern. The tool generates candidate names for geodata listed in the items table, which can then be applied using the _Geodata > Rename_ tool.
