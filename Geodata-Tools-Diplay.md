@@ -1,1 +1,1 @@
-EMPTY
+This tool will load all the geodata, listed in the input table selected in 'Table for Geodata', into your ArcMap display frame. 
