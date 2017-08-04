@@ -1,1 +1,1 @@
-EMPTY
+This tool copies raster geodata to a new location.  It also allows you to change some of the format/attributes of the raster geodata when copying. For more detailed help see [ESRI Help for the ‘Copy Raster (Data Management)’ tool](http://desktop.arcgis.com/en/arcmap/latest/tools/data-management-toolbox/copy-raster.htm).
