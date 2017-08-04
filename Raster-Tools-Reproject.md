@@ -1,1 +1,1 @@
-EMPTY
+This tool reprojects raster geodata from one projection to another. The tool uses the standard ArcGIS ‘Project Rasters (Data Management)’ tool. For more detailed help see [ESRI Help for the ‘Project Rasters (Data Management)’ tool](http://desktop.arcgis.com/en/arcmap/latest/tools/data-management-toolbox/project-raster.htm).
