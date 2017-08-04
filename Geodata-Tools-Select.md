@@ -1,1 +1,1 @@
-EMPTY
+This tool allows you to build a new geodata input table by browsing to and manually selecting individual geodata items to include in the table. The tool will not search sub-folders like the _Geodata > Search_ tool does.
