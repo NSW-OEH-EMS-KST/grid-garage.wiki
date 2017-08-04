@@ -1,1 +1,1 @@
-EMPTY
+This tool calculates statistics for raster geodata which allows ArcMap to properly stretch and symbolize raster geodata for display. The tool uses the standard ArcGIS ‘Calculate Statistics (Raster)’ tool. For more detailed help see [ESRI Help for the ‘Calculate Statistics’ in the Raster Toolbox (ArcGIS 10.4)](http://desktop.arcgis.com/en/arcmap/latest/tools/data-management-toolbox/calculate-statistics.htm).
