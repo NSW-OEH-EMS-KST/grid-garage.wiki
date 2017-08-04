@@ -1,1 +1,1 @@
-EMPTY
+This tool creates multiple rasters by looking up values found in another field in the table of the input raster. For more detailed help see [ESRI Help for the ‘Lookup (Raster)’ tool (10.4)](http://desktop.arcgis.com/en/arcmap/latest/tools/3d-analyst-toolbox/lookup.htm).
