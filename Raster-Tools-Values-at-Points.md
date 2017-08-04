@@ -1,1 +1,1 @@
-EMPTY
+This tool reports on the values of pixels under each point in the Feature Dataset for each raster grid in the ‘Table of Rasters’ table. The values are written to the output results table. For more detailed [ESRI Help see 'Extract Values To Table'](http://desktop.arcgis.com/en/arcmap/latest/tools/geostatistical-analyst-toolbox/extract-values-to-table.htm).
