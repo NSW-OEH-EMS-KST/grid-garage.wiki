@@ -1,1 +1,1 @@
-EMPTY
+This tool alters the raster geodata by changing the cell size and resampling method. The tool uses the standard ArcGIS Resample (Data Management) tool. For more detailed help see [ESRI Help for the ‘Resample (Data Management)’ tool](http://desktop.arcgis.com/en/arcmap/latest/tools/data-management-toolbox/resample.htm).
