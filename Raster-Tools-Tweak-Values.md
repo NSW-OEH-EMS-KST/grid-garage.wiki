@@ -1,1 +1,1 @@
-EMPTY
+This tool is used to tweak, or change, raster values. The changes can be restricted to a smaller range of values by applying a floor and ceiling, be scaled, translated and also converted to integer data type.  The changes to the pixel values are undertaken in the order they’re presented in the tool, ie. 1) Rescaling between a floor and ceiling, 2) Scale Factor, 3) Constant Shift and 4) Integerise. 
