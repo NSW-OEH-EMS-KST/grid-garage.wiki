@@ -1,1 +1,1 @@
-EMPTY
+This tool replaces all ‘NoData’ pixels with a user-defined value. The tool uses the standard ArcGIS ‘Copy (Data Management)’ tool. For more detailed help see [ESRI Help for the ‘Change NoData cells to a value’](http://desktop.arcgis.com/en/arcmap/latest/tools/spatial-analyst-toolbox/h-changing-nodata-cells-to-a-value.htm).
