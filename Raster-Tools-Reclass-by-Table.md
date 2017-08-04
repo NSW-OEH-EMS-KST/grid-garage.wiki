@@ -1,1 +1,1 @@
-EMPTY
+This tool Reclassifies (or changes) the values of the input cells of a raster using a remap table.The tool uses the standard ArcGIS ‘Reclass by Table (Spatial Analyst)’ tool. For more detailed help see [ESRI Help for the ‘Reclass by Table (Spatial Analyst)’ tool](http://desktop.arcgis.com/en/arcmap/latest/tools/spatial-analyst-toolbox/reclass-by-table.htm).
