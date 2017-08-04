@@ -6,7 +6,7 @@ This tool cuts out a piece of one feature class using one or more of the feature
 
 **Field for Geodata:** Select the field from the 'Table for Features' that contains the full path to the geodata items you want to copy.
 
-**Clip Features:* *Polygon feature used to clip the input features.  The boundary of the polygon feature will define the area clipped out.
+**Clip Features:** Polygon feature used to clip the input features.  The boundary of the polygon feature will define the area clipped out.
 
 + **TIP #1:** _The clip feature and the input feature must be in the same spatial projection._
 
