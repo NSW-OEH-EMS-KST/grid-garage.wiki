@@ -1,1 +1,1 @@
-EMPTY
+This tool replaces a user defined value to Null or ‘NoData’.  The tool uses the standard ArcGIS ‘Copy Raster (Data Management)’ tool. For more detailed help see [ESRI Help for the ‘Setting Values to NoData with Set Null’](http://desktop.arcgis.com/en/arcmap/latest/tools/spatial-analyst-toolbox/setting-cell-values-to-nodata-with-setnull.htm).
