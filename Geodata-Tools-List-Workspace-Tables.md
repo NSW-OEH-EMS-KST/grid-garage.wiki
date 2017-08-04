@@ -1,1 +1,1 @@
-EMPTY
+This tool searches through the input workspaces that you select and generates a list of all the table items it finds.  For all the Grid Garage results tables it also reports on the data and time they were generated. This tool can be useful for generating a chronological list of all the GIS operations undertaken using the Grid Garage tools, which is sometimes referred to as ‘lineage’ in dataset metadata statements.
