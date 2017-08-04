@@ -1,1 +1,1 @@
-EMPTY
+This tool applies simple transformations to the raster geodata values. Options include: Standardise, Stretch, Normalise, Log, Square root and Invert.
