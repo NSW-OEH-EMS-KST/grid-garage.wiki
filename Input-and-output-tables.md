@@ -16,3 +16,5 @@ _Figure 5. Results Table generated using the ‘Geodata > Search’ tool_
 If there is any errors encountered the tool will also generate a ‘fail’ table which has the same name as the Results Table with a ‘_FAIL’ suffix (see an example of a Fail Results Table in Figure 6).  The Fail Results Table will list the geodata items that failed and the ArcGIS error message to help you diagnose the problem.  You can then use the Fail Results Table as input into other Grid Garage tools to diagnose the problem or try a different approach to processing the geodata.
 
 **_Figure 6. Fail table generated when the ‘Geodata > Copy’ tool could not copy some of the input geodata items._**
+
+_**[[>>> NEXT PAGE >>>|Acknowledgements]]**_
