@@ -34,4 +34,4 @@ If the tool encounters any errors when processing any of the geodata then a seco
 *** 
 **Output Filename Prefix (optional):** Any text you enter in this input box will be added as a prefix (at the beginning) for all output file names.
 
-**Output Filename Suffix` (optional):** Any text you enter in this input box will be added as a suffix (at the end) for all output file names.
+**Output Filename Suffix (optional):** Any text you enter in this input box will be added as a suffix (at the end) for all output file names.
