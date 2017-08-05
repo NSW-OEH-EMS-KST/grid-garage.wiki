@@ -1,1 +1,3 @@
 We thank the following Grid Garage beta testers who provided valuable feedback on the tools and the user guide, including: Louise Goggin, Dymphna Javier, Arjan Wilkie, Andrew Steed and Jon Thorne. The software development component was funded by various sources including Western Local Land Services and Minor Capital Works from OEH as part of the ‘LM15 Realizing the Potential of Spatial Data in NSW’ project undertaken under the Landscape Management Knowledge Strategy 2014-15 Implementation Plan. We are also grateful for funding and support from the [Western Local Land Services](http://western.lls.nsw.gov.au/) that made the development of these tools possible.
+
+_**[[>>> NEXT PAGE >>>|Acknowledgements]]**_
