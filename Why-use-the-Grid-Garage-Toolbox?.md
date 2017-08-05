@@ -16,4 +16,4 @@ In summary the Grid Garage allows you to:
 
 The Grid Garage is intended for use by anyone with an understanding of GIS principles and an intermediate to advanced level of GIS skills.  Using the Grid Garage tools in ArcGIS ModelBuilder requires skills in the use of the ArcGIS ModelBuilder tool. In this manual we refer to all digital spatially referenced data as ‘geodata’, for a full list of commonly used terms and their definitions see [[Chapter 8 Glossary of terms|Glossary of terms]].
 
-_[[>>> NEXT PAGE >>>|Using the Grid Garage Tools]]_
+_**[[>>> NEXT PAGE >>>|Using the Grid Garage Tools]]**_
