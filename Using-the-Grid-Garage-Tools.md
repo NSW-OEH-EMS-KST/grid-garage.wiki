@@ -8,4 +8,4 @@ The Grid Garage tools are written in Python programming language and tested in A
     5. [[Setting up the Geoprocessing Environment|Setting up the Geoprocessing Environment]]
     6. [[Dealing with errors and crashes|Dealing with errors and crashes]]
 
-_**[[>>> NEXT PAGE >>>|Acknowledgements]]**_
+_**[[>>> NEXT PAGE >>>|Adding Grid Garage to the ArcMap ArcToolbox]]**_
