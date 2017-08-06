@@ -17,4 +17,4 @@ Place_Names.shp | FeatureClass | GDA_1994_MGA_Zone_56 | NA | NA | NA | NA | FID,
 Statewide_RiverConditionIndex.shp | FeatureClass | NSW_Lambert_Conformal_Conic | NA | NA | NA | NA | FID, Shape, OBJECTID, Catchment_, WSP, WaterSourc, RCI_HS...
 VegBorderRiversGwydir_Comp09_VIS3801.shp | FeatureClass | GCS_GDA_1994 | NA | NA | NA | NA | FID, Shape, Veg1, Veg2, Veg3, Comments, Cover_perc...|
 
-_**[[>>> NEXT PAGE >>>|Tutorial 1: Basic use of Grid Garage tools]]**_
+_**[[>>> NEXT PAGE >>>|Tutorial 1 Basic use of Grid Garage tools]]**_
