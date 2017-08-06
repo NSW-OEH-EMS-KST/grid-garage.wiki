@@ -2,4 +2,4 @@ All spatial geodata outputs will be written to the ‘Output  Workspace’.  The
 
 **_Figure 7 Example of a 'Result Workspace’ (file geodatabase) where the ‘Project Features’ tool has been run four times on three input files_**
 
-_**[[>>> NEXT PAGE >>>|Acknowledgements]]**_
+_**[[>>> NEXT PAGE >>>|Setting up the Geoprocessing Environment]]**_
