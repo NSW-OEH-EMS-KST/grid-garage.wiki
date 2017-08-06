@@ -17,4 +17,4 @@ If there is any errors encountered the tool will also generate a ‘fail’ tabl
 
 **_Figure 6. Fail table generated when the ‘Geodata > Copy’ tool could not copy some of the input geodata items._**
 
-_**[[>>> NEXT PAGE >>>|Acknowledgements]]**_
+_**[[>>> NEXT PAGE >>>|Geodata outputs]]**_
