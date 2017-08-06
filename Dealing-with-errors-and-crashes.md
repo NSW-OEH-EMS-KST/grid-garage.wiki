@@ -9,6 +9,9 @@ We have also found that sometimes when a tool crashes or causes fatal errors one
 
 If you are still having problems running the tools please report the issue to Tom Barrett (tom.barrett@environment.nsw.gov.au).
 
+ 
+_**[[>>> NEXT PAGE >>>|Using Grid Garage tools in ArcGIS ModelBuilder]]**_
+
 To help us diagnose and fix any bugs could you please send the ‘gg3.log’ file, the location of which is reported in the ‘Results’ window (see Figure X below). Access the Results window by selecting the ‘Geoprocessing > Results’ menu item in ArcMap.
 
 **_Figure X. Location of the ‘gg3.log’ file is reported in the Results window._**
