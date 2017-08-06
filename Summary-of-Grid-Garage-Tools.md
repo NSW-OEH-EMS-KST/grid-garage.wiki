@@ -82,3 +82,6 @@ Note that this tool compares the extent, or the bounding rectangle, of the two g
 15. The _[[Raster > Tweak Values|Raster Tools Tweak Values]]_ tool is used to tweak, or change, raster values. The changes can be restricted to a smaller range of values by applying a floor and ceiling, be scaled, translated and also converted to integer data type.  The changes to the pixel values are undertaken in the order they’re presented in the tool, ie. 1) Rescaling between a floor and ceiling, 2) Scale Factor, 3) Constant Shift and 4) Integerise. 
 
 16. The _[[Raster > Values at Points|Raster Tools Values at Points]]_ tool reports on the values of pixels under each point in the Feature Dataset for each raster grid in the ‘Table of Rasters’ table. The values are written to the output results table. For more detailed [ESRI Help see 'Extract Values To Table'](http://desktop.arcgis.com/en/arcmap/latest/tools/geostatistical-analyst-toolbox/extract-values-to-table.htm).
+
+_**[[>>> NEXT PAGE >>>|Technical documentation for Grid Garage tools]]**_
+
