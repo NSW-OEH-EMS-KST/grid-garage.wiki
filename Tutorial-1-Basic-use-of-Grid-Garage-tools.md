@@ -39,3 +39,4 @@ The Results table will contain a ‘geodata’ field listing all the geodata fou
 If you select a subset of files then only these selected files will be processed by any of the Grid Garage tools, if this table is selected for the ‘Table for Geodata’ input table. For example in the example below only shapefiles that have geographic spatial reference of GCS_GDA_1994 have been selected for processing.
 
 _**[[>>> NEXT PAGE >>>|Summary of Grid Garage Tools]]**_
+
