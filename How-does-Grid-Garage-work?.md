@@ -8,4 +8,4 @@ The following features are common to all tools:
 * Optional Input Parameters
 * Output Table(s)
 
-_**[[>>> NEXT PAGE >>>|Acknowledgements]]**_
+_**[[>>> NEXT PAGE >>>|Input and output tables]]**_
