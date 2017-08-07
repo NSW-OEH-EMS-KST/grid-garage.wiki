@@ -81,11 +81,6 @@ If the tool encounters any errors when processing any of the geodata then a seco
 * CRF —CRF format
 * MRF —MRF format
 
-**Transform:** Choose whether to apply the transformation, associated with the raster, to the output. 
-
-* NONE —Do not apply any associated transformations to the output.
-* Transform —Apply the associated transformation to the output.
-
 **Transform:** Choose whether to apply the transformation, associated with the raster, to the output. Select from:
 
 * NONE — Do not apply any associated transformations to the output.
