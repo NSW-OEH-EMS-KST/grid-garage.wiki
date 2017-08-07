@@ -86,45 +86,10 @@ If the tool encounters any errors when processing any of the geodata then a seco
 * NONE —Do not apply any associated transformations to the output.
 * Transform —Apply the associated transformation to the output.
 
-### Output Filename Affixes  *** 
-**Output Filename Prefix (optional):** Any text you enter in this input box will be added as a prefix (at the beginning) for all output file names.
-
-**Output Filename Suffix (optional):** Any text you enter in this input box will be added as a suffix (at the end) for all output file names.
-
-+ **TIP:** The size of the output raster data, on your hard drive, will be determined by the pixel type.  The pixel types outlined above are listed in order from smallest file size to largest. We recommend you use the smallest pixel type possible to avoid using up more space on your storage device than is necessary.
-
-**Scale Pixel Value (optional):** When the output is a different pixel type than the input (such as 16-bit to 8-bit) you can choose to have the values scaled to fit into the new range; otherwise, the values that do not fit into the new pixel range will be discarded. If scaling up, such as 8-bit to 16-bit, the minimum and maximum of the 8-bit values will be scaled to the minimum and maximum in the 16-bit range. If scaling down, such as 16-bit to 8-bit, the minimum and maximum of the 16-bit values will be scaled to the minimum and maximum in the 8-bit range. Select from:
-
-* NONE — The pixel values will remain the same and will not be scaled. Any values that do not fit within the value range will be discarded. This is the default.
-* ScalePixelValue — The pixel values will be scaled to the new pixel type. When you scale your pixel depth, your raster will display the same, but the values will be scaled to the new bit depth that was specified.
-
-**RGB to Colour Map (optional):** You can convert an 8-bit, 3-band (RGB) raster dataset, to a single-band raster geodata with a colour map. This operation will suppress colour noise that is often found in scanned images by examining the statistics for the raster geodata and classifying the values into 255 quantiles. This is ideal for screen captures, scanned maps, or scanned documents. This is not recommended for satellite or aerial imagery or thematic raster data.  Select from:
-
-* NONE — The output will remain as a 3-band (RGB) raster dataset. No conversion to a colour map will occur. This is the default.
-* RGBToColormap — A single-band raster dataset, with a colour map using 255 colours will be created. 
-
-**Format:** The output raster format. Select from:
-
-* TIFF —TIFF format
-* IMAGINE Image —ERDAS IMAGINE
-* BMP —BMP format
-* GIF —GIF format
-* PNG —PNG format
-* JPEG —JPEG format
-* JPEG2000 —JPEG 2000 format
-* DTED —DTED format
-* Esri Grid —Esri Grid format
-* Esri BIL —Esri BIL format
-* Esri BSQ —Esri BSQ format
-* Esri BIP —ESRI BIP format
-* ENVI —ENVI format
-* CRF —CRF format
-* MRF —MRF format
-
 **Transform:** Choose whether to apply the transformation, associated with the raster, to the output. Select from:
 
-* NONE —Do not apply any associated transformations to the output.
-* Transform —Apply the associated transformation to the output.
+* NONE — Do not apply any associated transformations to the output.
+* Transform — Apply the associated transformation to the output.
 
 ### Output Filename Affixes
 *** 
