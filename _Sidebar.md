@@ -10,7 +10,7 @@
     3. [[Input and output tables|Input and output tables]]
     4. [[Geodata outputs|Geodata outputs]]
     5. [[Setting up the Geoprocessing Environment|Setting up the Geoprocessing Environment]]
-    6. [[Dealing with errors and crashes|Dealing with errors and crashes]]
+    6. [[Issues and undocumented features]]
 
 3. [[Using Grid Garage tools in ArcGIS ModelBuilder|Using Grid Garage tools in ArcGIS ModelBuilder]]
 
