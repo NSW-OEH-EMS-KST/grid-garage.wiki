@@ -23,4 +23,4 @@ This tool provides a first stage in safely renaming datasets according to a set 
 *** 
 **Output Filename Prefix (optional):** Any text you enter in this input box will be added as a prefix (at the beginning) for all output file names.
 
-**Output Filename Suffix` (optional):** Any text you enter in this input box will be added as a suffix (at the end) for all output file names.
+**Output Filename Suffix (optional):** Any text you enter in this input box will be added as a suffix (at the end) for all output file names.
