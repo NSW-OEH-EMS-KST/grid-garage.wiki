@@ -4,7 +4,7 @@ These are tools that can use any goedata type as input for processing. The _Geod
 2. [[Copy|Geodata Tools Copy]]
 3. [[Delete|Geodata Tools Delete]]
 4. [[Describe|Geodata Tools Describe]]
-5. [[Display|Geodata Tools Diplay]]
+5. [[Display|Geodata Tools Display]]
 6. [[Generate Names|Geodata Tools Generate Names]]
 7. [[List Workspace Tables|Geodata Tools List Workspace Tables]]
 8. [[Rename|Geodata Tools Rename]]
