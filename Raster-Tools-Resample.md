@@ -12,13 +12,13 @@ This tool alters the raster geodata by changing the cell size and resampling met
 
 **Field for Raster:** Select the field from the 'Table for Rasters' that contains the full path to the raster items you want to clip.
 
-**Resampling Method (optional):** The resampling algorithm to be used. The default is NEAREST. Select from:
+**Resampling Method:** The resampling algorithm to be used. The default is NEAREST. Select from:
 •	NEAREST — Nearest neighbour assignment 
 •	BILINEAR — Bilinear interpolation 
 •	CUBIC — Cubic convolution 
 •	MAJORITY — Majority resampling
 
-**Cell Size (optional):** The cell size of the new raster using an existing raster dataset or specify its width (x) and height (y). You can specify the cell size in 3 different ways: 
+**Cell Size:** The cell size of the new raster using an existing raster dataset or specify its width (x) and height (y). You can specify the cell size in 3 different ways: 
 •	Using a single number specifying a square cell size.
 •	Using two numbers that specify the X and Y cell size, which is space delimited.
 •	Using the path of a raster dataset from which the square cell size will be imported.
@@ -33,6 +33,10 @@ If you have set the ArcGIS ‘Workspace' parameter in the _Geoprocessing > Envir
 If the tool encounters any errors when processing any of the geodata then a second results table will be generated, with a ‘_FAIL’ suffix, listing the input geodata that failed and any ESRI error messages. If you choose a folder for the Output Workspace then the result table will be written to a comma-delimited (CSV) text file which will not allow you to select rows for processing when using the table as input for other Grid Garage Tools.
 
 <u>Result Table file name:</u>  The default name will always take the form of ‘ResampleRasterTool_date_time’, where ‘date’ and ‘time’ are the date and time that the tool was run.
+
+### Output File (Dataset) Workspace
+***
+**Output File Workspace (optional):** If you want the output geodata files to be saved in a different location to the ‘Output Workspace’ you can select a new location (folder or File Geodatabase, depending on the output file type). The result tables will still be written to the ‘Output Workspace’ specified above.
 
 ### Output Filename Affixes
 ***
