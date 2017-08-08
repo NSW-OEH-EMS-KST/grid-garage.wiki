@@ -7,7 +7,7 @@ This tool reports on the values of pixels under each point in the Feature Datase
 
 **Field for Raster:** Select the field from the 'Table for Rasters' that contains the full path to the raster items you want to process.
 
-**Select Point Feature Dataset:** Select the folder icon to select the feature point dataset that contains the points you want to use for reporting on the raster pixel values.
+**Point Features:** Select the folder icon to select the feature point dataset that contains the points you want to use for reporting on the raster pixel values.
 
 + **TIP:** This tool will only work if all the raster and the feature point datasets are in the same projection.
 
