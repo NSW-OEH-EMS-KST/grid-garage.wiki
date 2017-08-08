@@ -38,6 +38,11 @@ If the tool encounters any errors when processing any of the geodata then a seco
 
 + **TIP:** We recommend that you select ‘MAINTAIN_EXTENT’ if you want the output raster to align with your _Geoprocessing > Environment Settings_. 
 
+### Output File (Dataset) Workspace
+***
+
+**Output File Workspace (optional):** If you want the output geodata files to be saved in a different location to the ‘Output Workspace’ you can select a new location (folder or File Geodatabase, depending on the output file type). The result tables will still be written to the ‘Output Workspace’ specified above.
+
 ### Output Filename Affixes  *** 
 **Output Filename Prefix (optional):** Any text you enter in this input box will be added as a prefix (at the beginning) for all output file names.
 
