@@ -1,11 +1,11 @@
 This tool returns a table listing all the geodata found in the given workspace(s) in a ‘results table’ illustrated in the example below. The results table stores the path to each of the geodata items in the ‘geodata’ field. This table can then be used as an input into any of the other Grid Garage batching tools. If you want to restrict the processing to only selected rows (geodata items) then you need to ensure the ‘Output Workspace’ is a ‘file geodatabase’, or GDB. If you choose a folder for the Output Workspace then the output table will be written to a comma-delimited (CSV) text file which will not allow you to select rows for processing when using the table as input for Grid Garage tools.
 
++ _**TIP:** This is always the first step for any Grid Garage work flow._
+
++ _**TIP:** Be aware that different computers may map network folders to different drive letters.  This would mean that the path to the geodata reported in the results table would not work in a GG tool run on a different computer where the folders are mapped to a different drive letter._
+
 ### User Inputs
 ***
-
-+ **TIP:** This is the first step for any Grid Garage work flow.
-
-+ **TIP:** Be aware that different computers may map network folders to different drive letters.  This would mean that the path to the geodata reported in the results table would not work in a GG tool run on a different computer where the folders are mapped to a different drive letter.
 
 **Workspaces to Search:** You can navigate to and add one or more workspaces, i.e. folders or geodatabases, to search for data.
 
