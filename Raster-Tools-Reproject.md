@@ -8,7 +8,7 @@ This tool reprojects raster geodata from one projection to another. The tool use
 
 **Output Spatial Reference:** The coordinate system to which the input raster will be projected. The default value is set based on the Output Coordinate System environment setting. If you want to select a coordinate system that differs from the default then click on the list icon to the right and select a new one.
 
-**Output Cell Size (optional):** The cell size for the new raster dataset. The default cell size is the cell size of the selected raster dataset. Or you can specify the ‘minimum’ or ‘maximum’ of inputs or a user defined cell size based on the values entered in the input box.
+**Cell Size:** The cell size for the new raster dataset. The default cell size is the cell size of the selected raster dataset. Or you can specify the ‘minimum’ or ‘maximum’ of inputs or a user defined cell size based on the values entered in the input box.
 
 **Resampling Method:** The resampling algorithm to be used. The default is NEAREST. Select from:
 
@@ -36,6 +36,10 @@ If the tool encounters any errors when processing any of the geodata then a seco
 **Registration Point (optional):** The x and y coordinates (in the output space) used for pixel alignment. The registration point works similar to the concept of snap raster. Instead of snapping the output to an existing raster cell alignment, the registration point allows you to specify the origin point for anchoring the output cells. All output cells will be an interval of the cell size away from this point. This point does not have to be a corner coordinate or fall within the raster dataset. The Snap Raster environment setting will take priority over the Registration Point parameter. Therefore, if you want to set the registration point, make sure that Snap Raster is not set.
 
 **Transformation Overrides (optional):** The transformation method used between two geographic systems or datums. The geographic transformation is optional when the input and output coordinate systems have the same datum. If the input and output datum are different, a geographic transformation needs to be specified. For information on each supported geographic (datum) transformations, see the geographic_transformations.pdf file to be found in the \Documentation folder of your ArcGIS installation.
+
+### Output File (Dataset) Workspace
+***
+**Output File Workspace (optional):** If you want the output geodata files to be saved in a different location to the ‘Output Workspace’ you can select a new location (folder or File Geodatabase, depending on the output file type). The result tables will still be written to the ‘Output Workspace’ specified above.
 
 ### Output Filename Affixes
 *** 
