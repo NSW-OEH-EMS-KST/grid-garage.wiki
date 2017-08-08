@@ -10,11 +10,11 @@ This tool converts fields within vector feature classes into raster feature clas
 
 _**Figure 11 Example of an Items table containing a field that lists the fields to use when creating raster features from the polygon input features (shapefiles in this case).**_
 
+**Field for feature:** Select the field from the 'Table for Features and Fields' that contains the full path to the geodata items you want to have processed by the tool.
+
 **Field for fields:** Select the field from the 'Table for Features and Fields' that contains the list of fields you want converted into raster datasets.
 
 **TIP:** Note that date fields cannot be converted to raster datasets and will trigger an error (documented in the ‘_Fail’ table). 
-
-**Field for feature:** Select the field from the 'Table for Features and Fields' that contains the full path to the geodata items you want to have processed by the tool.
 
 **Cell Size:** This is the cell size of the output rasters generated from the feature fields. You can base this on existing datasets (from the drop-down menu) or specify a value in the input box below. 
 
@@ -29,6 +29,11 @@ If you have set the ArcGIS ‘Workspace' parameter in the _Geoprocessing > Envir
 If the tool encounters any errors when processing any of the geodata then a second results table will be generated, with a ‘_FAIL’ suffix, listing the input geodata that failed and any ESRI error messages. If you choose a folder for the Output Workspace then the result table will be written to a comma-delimited (CSV) text file which will not allow you to select rows for processing when using the table as input for other Grid Garage Tools.
 
 <u>Result Table file name:</u>  The default name will always take the form of ‘RasteriseByTableFeatureTool_date_time’, where ‘date’ and ‘time’ are the date and time that the tool was run.
+
+### Output File (Dataset) Workspace
+***
+
+**Output File Workspace (optional):** If you want the output geodata files to be saved in a different location to the ‘Output Workspace’ you can select a new location (folder or File Geodatabase, depending on the output file type).
 
 ### Output Filename Affixes
 *** 
