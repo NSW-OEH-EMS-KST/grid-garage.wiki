@@ -11,10 +11,6 @@ This tool provides a first stage in safely renaming datasets according to a set 
 
 **Replacements (Optional):** Character replacements in the form of FIND,REPLACE. e.g. '001,1' will change 'file_001' to 'file_1'. Replacements are applied in order, starting from the first rule and working top-down, and are case-sensitive. You can also do multiple replacements by separating each one by a semi-colon e.g. ‘001,1;2017,17;abc,xyz’. Remember that this tool is not applying the names so if unsatisfactory names are generated just re-run with different replacements until you are happy.
 
-**Prefix (Optional):** Prefix to be applied. e.g. a value of 'myprefix_' will generate 'myprefix_filename' from an input of 'filename'.
-
-**Suffix (Optional):** Suffix to be applied. e.g. a value of '_mysuffix' will generate ' filename_mysuffix' from an input of 'filename'.
-
 **Result Table Name:** You can choose to use the default table name or specify a different name for the Grid Garage results table. The Grid Garage results table contains the list of geodata found in the workspace(s) you have selected. If the tool encounters any errors when querying any of the geodata then a second results table will be generated, with a ‘_FAIL’ suffix, listing the input geodata that failed and any ESRI error messages. If you choose a folder for the Output Workspace then the result table will be written to a comma-delimited (CSV) text file which will not allow you to select rows for processing when using the table as input for other Grid Garage Tools.
 
 <u>Result Table file name:</u>  The default name will always take the form of ‘GenerateNamesGeodataTool_date_time’, where ‘date’ and ‘time’ are the date and time that the tool was run.
