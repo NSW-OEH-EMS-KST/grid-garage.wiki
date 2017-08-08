@@ -38,6 +38,10 @@ If the tool encounters any errors when processing any of the geodata then a seco
 * DATA — Signifies that if any cell location on the input raster contains a value not present or reclassed in a remap table, the value should remain intact and be written for that location to the output raster. This is the default. 
 * NODATA — Signifies that if any cell location on the input raster contains a value not present or reclassed in a remap table, the value will be reclassed to NoData for that location on the output raster.
 
+### Output File (Dataset) Workspace
+***
+**Output File Workspace (optional):** If you want the output geodata files to be saved in a different location to the ‘Output Workspace’ you can select a new location (folder or File Geodatabase, depending on the output file type). The result tables will still be written to the ‘Output Workspace’ specified above.
+
 ### Output Filename Affixes
 *** 
 **Output Filename Prefix (optional):** Any text you enter in this input box will be added as a prefix (at the beginning) for all output file names.
