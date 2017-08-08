@@ -1,6 +1,6 @@
 This tool converts fields within vector feature classes into raster feature classes based on a list of fields stored in the Items table.  In addition to the ‘geodata’ field the each input data set must have a field that contains a list of fields, for each input feature class that you want converted into raster features.  The Grid Garage _Geodata > Describe_ tool can be used to generate a list of all the fields present in each input feature attribute table. For more detailed help see [ESRI Help for the ‘Feature to Raster (Conversion)’ tool](http://desktop.arcgis.com/en/arcmap/latest/tools/conversion-toolbox/feature-to-raster.htm).
 
-+ _**TIP:**  Make sure you set the Geoprocessing > Environments.. defaults before running this tool. See [[Setting up the Geoprocessing Environment|Setting up the Geoprocessing Environment]], for instructions._ 
++ _**TIP:**  Make sure you set the Geoprocessing > Environments.. defaults before running this tool. See [[Setting up the Geoprocessing Environment|Setting up the Geoprocessing Environment]], for instructions._
 
 ### User Inputs
 ***
@@ -13,7 +13,7 @@ _**Figure 11 Example of an Items table containing a field that lists the fields 
 
 **Field for fields:** Select the field from the 'Table for Features and Fields' that contains the list of fields you want converted into raster datasets.
 
-+ _**TIP:** Note that date fields cannot be converted to raster datasets and will trigger an error (documented in the ‘_Fail’ table)._ 
++ _**TIP:** Note that date fields cannot be converted to raster datasets and will trigger an error (documented in the ‘\_Fail’ table)._
 
 **Cell Size:** This is the cell size of the output rasters generated from the feature fields. You can base this on existing datasets (from the drop-down menu) or specify a value in the input box below. 
 
