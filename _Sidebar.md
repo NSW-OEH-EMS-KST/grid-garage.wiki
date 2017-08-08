@@ -56,9 +56,10 @@
         11. [[Resample|Raster Tools Resample]]
         12. [[Set NoData Value|Raster Tools Set NoData Value]]
         13. [[Set Value to Null|Raster Tools Set Value to Null]]
-        14. [[Transform|Raster Tools Transform]]
-        15. [[Tweak Values|Raster Tools Tweak Values]]
-        16. [[Values at Points|Raster Tools Values at Points]]
+        14. [[Raster to ASCII|Raster to ASCII]]
+        15. [[Transform|Raster Tools Transform]]
+        16. [[Tweak Values|Raster Tools Tweak Values]]
+        17. [[Values at Points|Raster Tools Values at Points]]
 
 7. [[Other tips – Generating a metadata file from ArcGIS geodata|Other tips]]
 
