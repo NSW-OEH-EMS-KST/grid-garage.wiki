@@ -60,6 +60,7 @@
         15. [[Transform|Raster Tools Transform]]
         16. [[Tweak Values|Raster Tools Tweak Values]]
         17. [[Values at Points|Raster Tools Values at Points]]
+        18. [[Values to Points|Raster Tools Values to Points]]
 
 7. [[Other tips – Generating a metadata file from ArcGIS geodata|Other tips]]
 
