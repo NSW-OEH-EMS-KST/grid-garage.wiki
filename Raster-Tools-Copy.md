@@ -63,28 +63,15 @@ If the tool encounters any errors when processing any of the geodata then a seco
 * NONE — The output will remain as a 3-band (RGB) raster dataset. No conversion to a colour map will occur. This is the default.
 * RGBToColormap — A single-band raster dataset, with a colour map using 255 colours will be created. 
 
-**Format:** The output raster format. Select from:
-
-* TIFF —TIFF format
-* IMAGINE Image —ERDAS IMAGINE
-* BMP —BMP format
-* GIF —GIF format
-* PNG —PNG format
-* JPEG —JPEG format
-* JPEG2000 —JPEG 2000 format
-* DTED —DTED format
-* Esri Grid —Esri Grid format
-* Esri BIL —Esri BIL format
-* Esri BSQ —Esri BSQ format
-* Esri BIP —ESRI BIP format
-* ENVI —ENVI format
-* CRF —CRF format
-* MRF —MRF format
-
 **Transform:** Choose whether to apply the transformation, associated with the raster, to the output. Select from:
 
 * NONE — Do not apply any associated transformations to the output.
 * Transform — Apply the associated transformation to the output.
+
+### Output File (Dataset) Workspace
+***
+
+**Output File Workspace (optional):** If you want the output geodata files to be saved in a different location to the ‘Output Workspace’ you can select a new location (folder or File Geodatabase, depending on the output file type). The result tables will still be written to the ‘Output Workspace’ specified above.
 
 ### Output Filename Affixes
 *** 
