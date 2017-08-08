@@ -8,9 +8,9 @@ This tool cuts out a piece of one feature class using one or more of the feature
 
 **Clip Features:** Polygon feature used to clip the input features.  The boundary of the polygon feature will define the area clipped out.
 
-+ **TIP:** _The clip feature and the input feature must be in the same spatial projection._
++ _**TIP:** The clip feature and the input feature must be in the same spatial projection._
 
-+ **TIP:** _Note that each time this tool is run the output will overwrite any output from a previous run._ 
++ _**TIP:** Note that each time this tool is run the output will overwrite any output from a previous run._ 
 
 **Output Workspace:** This is the location for the Grid Garage results table containing the list of geodata processed by the tool as well as any data outputs.  If the tool encounters any errors when processing the input geodata then a second results table will be generated, with a '_FAIL' suffix, listing the input geodata that failed and any ESRI error messages. 
 
