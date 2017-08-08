@@ -9,11 +9,11 @@ This tool converts fields within vector polygon feature classes into raster feat
 
 **Figure 12 Example of an Items table containing a field that lists the fields to use when creating raster features from the polygon input features (shapefiles in this case).**
 
+**Field for feature:** Select the field from the 'Table for Features and Fields' that contains the full path to the geodata items you want to have processed by the tool.
+
 **Field for fields:** Select the field from the 'Table for Features and Fields' that contains the list of fields you want converted into raster datasets.
 
 **TIP:** Note that date fields cannot be converted to raster datasets and will trigger an error (documented in the ‘_Fail’ table). 
-
-**Field for feature:** Select the field from the 'Table for Features and Fields' that contains the full path to the geodata items you want to have processed by the tool.
 
 **Field for priority field (optional):** This field is used to determine which feature should take preference over another feature that falls over a cell. When it is used, the feature with the largest positive priority is always selected for conversion irrespective of the Cell assignment type chosen.
 
