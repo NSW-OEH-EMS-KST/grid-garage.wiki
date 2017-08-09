@@ -1,6 +1,6 @@
 This tool exports raster grids to ASCII grid format. For more information see [ESRI Help for the ‘Raster to ASCII’ tool](http://desktop.arcgis.com/en/arcmap/latest/tools/conversion-toolbox/raster-to-ascii.htm).
 
-+ **TIP:** Note that you will need to use the _Raster > Build Attribute Table_ tool to generate Raster Attribute Tables for the output (integer) raster datasets.
++ _**TIP:** Note that you will need to use the Raster > Build Attribute Table tool to generate Raster Attribute Tables for the output (integer) raster datasets._
 
 ### User Inputs
 ***
