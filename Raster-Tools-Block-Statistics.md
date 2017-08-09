@@ -1,6 +1,7 @@
-This tool Partitions the input into non-overlapping blocks and calculates the statistic of the values within each block. The value is assigned to all of the cells in each block in the output. This is illustrated in Figure 13 below. If the data type of the input raster is floating point then only a subset of the statistics will be available (MEAN, MAXIMUM, MINIMUM, RANGE, STD and SUM. For more detailed help see [ESRI Help for the ‘Block Statistics (Spatial Analyst)’ tool](http://desktop.arcgis.com/en/arcmap/latest/tools/spatial-analyst-toolbox/block-statistics.htm).
+This tool Partitions the input into non-overlapping blocks and calculates the statistic of the values within each block. The value is assigned to all of the cells in each block in the output. This is illustrated in the Figure below. If the data type of the input raster is floating point then only a subset of the statistics will be available (MEAN, MAXIMUM, MINIMUM, RANGE, STD and SUM. For more detailed help see [ESRI Help for the ‘Block Statistics (Spatial Analyst)’ tool](http://desktop.arcgis.com/en/arcmap/latest/tools/spatial-analyst-toolbox/block-statistics.htm).
 
-**Figure 13 Illustration of how Block Statistics works**
+![Illustration of Block Statistics](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_BlockStats.JPG)
+**Illustration of how Block Statistics works**
 
 ### User Inputs
 ***
