@@ -62,7 +62,7 @@
         17. [[Values at Points|Raster Tools Values at Points]]
         18. [[Values to Points|Raster Tools Values to Points]]
 
-7. [[Other tips – Generating a metadata file from ArcGIS geodata|Other tips]]
+7. [[Other tips|Other tips]]
 
 8. [[Glossary of terms|Glossary of terms]]
 
