@@ -66,5 +66,5 @@
 
 8. [[Glossary of terms|Glossary of terms]]
 
-9. [[Known issues and bugs|Known issues]]
+9. [[Known issues|Known issues]]
 
