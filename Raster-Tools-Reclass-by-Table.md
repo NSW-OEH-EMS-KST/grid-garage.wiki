@@ -9,7 +9,7 @@ This tool Reclassifies (or changes) the values of the input cells of a raster us
 
 **Remap table:** Table holding fields defining value ranges to be reclassified and the values they will become. See Table 3 below for an example.
 
-+ **TIP:** You need to create this table.  The most common method to do this is to copy the raster attribute table and add extra fields to it, i.e. add the ‘From’, ‘To’ and ‘Output’ fields.
++ _**TIP:** You need to create this table.  The most common method to do this is to copy the raster attribute table and add extra fields to it, i.e. add the ‘From’, ‘To’ and ‘Output’ fields._
 
 **Field for From Value:** Field holding the beginning value for each value range to be reclassified. This is a numeric field of the input remap table
 
@@ -19,7 +19,7 @@ This tool Reclassifies (or changes) the values of the input cells of a raster us
 
 **Table 3 Example of a 'Remap table’ that reclassifies a raster dataset from 0-100 range to integer classes 1-4.**
 
-+ **TIP:**  To reclassify individual values, use a simple remap table of two fields. The first field identifies the value to reclassify, and the other field identifies the value to assign to it. Set the 'To’ field value the same as the 'From’ field value. The value to assign to the output is 'Output’ field value.
++ _**TIP:**  To reclassify individual values, use a simple remap table of two fields. The first field identifies the value to reclassify, and the other field identifies the value to assign to it. Set the 'To’ field value the same as the 'From’ field value. The value to assign to the output is 'Output’ field value._
 
 **Output Workspace:** This is the location for the Grid Garage results table containing the list of geodata processed by the tool as well as any data outputs.  If the tool encounters any errors when processing the input geodata then a second results table will be generated, with a ‘_FAIL’ suffix, listing the input geodata that failed and any ESRI error messages. 
 
