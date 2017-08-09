@@ -27,7 +27,7 @@ If you have set the ArcGIS ‘Workspace' parameter in the _Geoprocessing > Envir
 
 If the tool encounters any errors when processing any of the geodata then a second results table will be generated, with a ‘_FAIL’ suffix, listing the input geodata that failed and any ESRI error messages. If you choose a folder for the Output Workspace then the result table will be written to a comma-delimited (CSV) text file which will not allow you to select rows for processing when using the table as input for other Grid Garage Tools.
 
-<u>Result Table file name:</u>  The default name will always take the form of ‘RasteriseByTableFeatureTool_date_time’, where ‘date’ and ‘time’ are the date and time that the tool was run.
+<u>Result Table file name:</u>  The default name will always take the form of ‘FeatureToRasterTool_date_time’, where ‘date’ and ‘time’ are the date and time that the tool was run.
 
 ### Output File (Dataset) Workspace
 ***
