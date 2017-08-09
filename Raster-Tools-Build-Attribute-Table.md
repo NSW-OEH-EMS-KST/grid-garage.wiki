@@ -1,5 +1,7 @@
 This tool builds the raster attribute table (RAT) for raster feature classes that do not have one. The tool uses the standard ArcGIS ‘Build Raster Attribute Table (Data Management)’ tool. For more detailed help see [ESRI Help for the ‘Build Raster Attribute Table’ Tool in the Data Management Toolbox](http://desktop.arcgis.com/en/arcmap/latest/tools/data-management-toolbox/build-raster-attribute-table.htm).
 
++ _**TIP:** If you build the RAT for a raster that is being displayed in ArcMap you may need to remove and then re-add the geodata layer to view the RAT after it has been built using this tool._
+
 ### User Inputs
 ***
 
