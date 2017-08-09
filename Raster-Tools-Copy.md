@@ -51,7 +51,7 @@ If the tool encounters any errors when processing any of the geodata then a seco
 |32_BIT_FLOAT   |A 32-bit data type supporting decimals|Floating point (decimals) with large range|
 |64_BIT         |A 64-bit data type supporting decimals|Floating point (decimals) with very large range|
 
-+ **TIP:** The size of the output raster data, on your hard drive, will be determined by the pixel type.  The pixel types outlined above are listed in order from smallest file size to largest. We recommend you use the smallest pixel type possible to avoid using up more space on your storage device than is necessary.
++ _**TIP:** The size of the output raster data, on your hard drive, will be determined by the pixel type.  The pixel types outlined above are listed in order from smallest file size to largest. We recommend you use the smallest pixel type possible to avoid using up more space on your storage device than is necessary._
 
 **Scale Pixel Value (optional):** When the output is a different pixel type than the input (such as 16-bit to 8-bit) you can choose to have the values scaled to fit into the new range; otherwise, the values that do not fit into the new pixel range will be discarded. If scaling up, such as 8-bit to 16-bit, the minimum and maximum of the 8-bit values will be scaled to the minimum and maximum in the 16-bit range. If scaling down, such as 16-bit to 8-bit, the minimum and maximum of the 16-bit values will be scaled to the minimum and maximum in the 8-bit range. Select from:
 
