@@ -6,7 +6,7 @@ This tool Extracts the cell values of a raster based on a set of point features 
 
 **Field for Raster:** Select the field from the 'Table for Rasters' that contains the full path to the raster items you want to process.
 
-**Field for query (optional):** ?????
+**Field for query (optional):** If you specify a text field in the input feature geodata that describes an SQL search term, then this query will be applied before exporting the geodata. See [ESRI Help for format of the search query](http://desktop.arcgis.com/en/arcmap/latest/map/working-with-layers/sql-reference-for-query-expressions-used-in-arcgis.htm).
 
 **Point Features:** Select the folder icon to select the feature point dataset that contains the points you want to use for reporting on the raster pixel values.
 
