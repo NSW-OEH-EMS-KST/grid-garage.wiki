@@ -1,4 +1,3 @@
-### Glossary of terms
 
 **Term** | **Meaning**
 --- | --- 
