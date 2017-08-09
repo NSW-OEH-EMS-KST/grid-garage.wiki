@@ -35,7 +35,7 @@ If the tool encounters any errors when processing any of the geodata then a seco
 
 **Integerise Result (optional):** Converts the data type to integer by ‘truncation’. .
 
-+ **TIP:** The ‘Integerise Result (optional)’ function truncates floating point numbers eg. 1.9 becomes 1.0.  To convert floating point values to integer by ‘rounding’ you will need to add 0.5, ie. Constant Shift Value (optional) = 0.5.
++ _**TIP:** The ‘Integerise Result (optional)’ function truncates floating point numbers eg. 1.9 becomes 1.0.  To convert floating point values to integer by ‘rounding’ you will need to add 0.5, ie. Constant Shift Value (optional) = 0.5._
 
 ### Output File (Dataset) Workspace
 ***
