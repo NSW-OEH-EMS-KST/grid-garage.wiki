@@ -1,5 +1,7 @@
 This tool copies raster geodata to a new location.  It also allows you to change some of the format/attributes of the raster geodata when copying. For more detailed help see [ESRI Help for the ‘Copy Raster (Data Management)’ tool](http://desktop.arcgis.com/en/arcmap/latest/tools/data-management-toolbox/copy-raster.htm).
 
++ _**TIP:** Note that the output raster alignment and cell size will always be the same as the input data and If the ‘Output Extent’ or ‘Clipping Feature’ do not align with the input raster geodata then the clipped raster will have a slightly different extent (usually one cell larger)._
+
 ### User Inputs
 ***
 
