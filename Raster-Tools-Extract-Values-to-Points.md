@@ -22,6 +22,16 @@ If the tool encounters any errors when processing any of the geodata then a seco
 
 <u>Result Table file name:</u>  The default name will always take the form of ‘ValuesToPointsRasterTool_date_time’, where ‘date’ and ‘time’ are the date and time that the tool was run.
 
+### Options
+*** 
+**Interpolate Values (Optional):** Specifies whether or not interpolation will be used.
+* NONE — No interpolation will be applied; the value of the cell centre will be used. This is the default.
+* INTERPOLATE — The value of the cell will be calculated from the adjacent cells with valid values using bilinear interpolation. NoData values will be ignored in the interpolation unless all adjacent cells are NoData.
+
+**Add Raster Attributes (Optional):** Determines if the raster attributes are written to the output point feature dataset.
+* VALUE_ONLY — Only the value of the input raster is added to the point attributes. This is the default.
+* ALL — All the fields from the input raster (except Count) will be added to the point attributes.
+
 ### Output File (Dataset) Workspace
 ***
 **Output File Workspace (optional):** If you want the output geodata files to be saved in a different location to the ‘Output Workspace’ you can select a new location (folder or File Geodatabase, depending on the output file type). The result tables will still be written to the ‘Output Workspace’ specified above.
