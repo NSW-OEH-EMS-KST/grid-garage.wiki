@@ -1,1 +1,1 @@
-[Test link to file](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/MASTER_TIP_TEMPLATE_OEH_EXAMPLE.csv)
+[Test link to file](https://environmentnswgov-my.sharepoint.com/personal/tom_barrett_environment_nsw_gov_au/_layouts/15/guestaccess.aspx?docid=153b9187252f04868a37f172f663350e7&authkey=AYGWldEGY_ZmsLCVJmqD0gU)
