@@ -1,1 +1,1 @@
-EMPTY
+[Test link to file](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/MASTER_TIP_TEMPLATE_OEH_EXAMPLE.csv)
