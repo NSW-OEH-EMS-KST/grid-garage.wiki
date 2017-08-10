@@ -1,4 +1,4 @@
-This tool is used to generate a table that contains all the fields you want to be included in the MCAS-S TIP file. This is the first step in generating the TIP metadata files for all the rasters in your MCAS-S datapack (stack of aligned rasters).
+This is a custom tool used to generate a table that contains all the fields you want to be included in the MCAS-S TIP file. This is the first step in generating the TIP metadata files for all the rasters in your MCAS-S datapack (stack of aligned rasters).
 
 ### User Inputs
 ***
