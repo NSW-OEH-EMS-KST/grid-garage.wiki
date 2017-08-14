@@ -7,7 +7,7 @@ This tool is used to export GIS metadata to an XML and HTML file format. For mor
 
 **Field for geodata:** Select the field from the 'Table of Geodata' that contains the full path to the raster items you want to generate XML and HTML metadata files for.
 
-**Style Sheet:** Use the default value .. ???
+**Style Sheet:** This is the translator XML. If the default XML does not work please see [ESRI Help documentation for form information about this parameter]( http://desktop.arcgis.com/en/arcmap/Latest/tools/conversion-toolbox/export-metadata.htm).
  
 **Output Workspace:** This is the location for the Grid Garage results table containing the list of geodata processed by the tool as well as any data outputs.  If the tool encounters any errors when processing the input geodata then a second results table will be generated, with a ‘_FAIL’ suffix, listing the input geodata that failed and any ESRI error messages. 
 
