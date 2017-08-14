@@ -1,5 +1,7 @@
-All spatial geodata outputs will be written to the ‘Output  Workspace’.  The first time the tool is run the output geodata will be written to the Output Workspace using the same name as the input geodata.  If the tool is run again the output geodata will be given the same name plus a number, starting at zero (0) and incrementing each time the tool is run, as shown in Figure 7.  
+By default the Results Table and all the spatial geodata outputs will be written to the ‘Output  Workspace’.  But if you want the spatial data to be output in a different location you can choose a new location in the 'Output File (Dataset) Workspace' shown in the figure below.
 
-**_Figure 7 Example of a 'Result Workspace’ (file geodatabase) where the ‘Project Features’ tool has been run four times on three input files_**
+_The Geodata > Copy tool showing where you can specify a new location for the output geodata_
+![Data output location](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_GeodataCopyDataOutput.JPG)
+
 
 _**[[>>> NEXT PAGE >>>|Setting up the Geoprocessing Environment]]**_
