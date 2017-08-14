@@ -1,5 +1,5 @@
-<img align="right" src="https://github.com/NSW-OEH-EMS-KST/grid-garage-3/blob/master/img/ggf1.png">
-The OEH ArcGIS Grid Garage Toolbox (Grid Garage) will help you undertake repetitive Geographic Information System (GIS) tasks required to process GIS data (geodata) into a standard, spatially aligned format.  This format is required by most, grid or raster, spatial modelling tools such as the Multi-criteria Analysis Shell for Spatial Decision Support (MCAS-S). For more information about MCAS-S and to download the software follow this link:
+<img align="right" src="https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_ToolBox.JPG">
+The OEH ArcGIS Grid Garage Toolbox (Grid Garage) will help you undertake repetitive Geographic Information System (GIS) tasks required to process GIS data (geodata) into a standard, spatially aligned format.  This format is required by most grid, or raster, spatial modelling tools such as the Multi-criteria Analysis Shell for Spatial Decision Support (MCAS-S). For more information about MCAS-S and to download the software follow this link:
 
 [ABARES MCAS-S home page](http://www.agriculture.gov.au/abares/aclump/multi-criteria-analysis/).
 
@@ -14,6 +14,8 @@ In summary the Grid Garage allows you to:
 * Record any errors when batch processing and diagnose errors by interrogating the input geodata that failed.
 * Develop your own models in ArcGIS ModelBuilder that allow you to automate any GIS workflow utilising one or more of the Grid Garage tools that can process an unlimited number of inputs.
 
-The Grid Garage is intended for use by anyone with an understanding of GIS principles and an intermediate to advanced level of GIS skills.  Using the Grid Garage tools in ArcGIS ModelBuilder requires skills in the use of the ArcGIS ModelBuilder tool. In this manual we refer to all digital spatially referenced data as ‘geodata’, for a full list of commonly used terms and their definitions see [[Chapter 8 Glossary of terms|Glossary of terms]].
+The Grid Garage is intended for use by anyone with an understanding of GIS principles and an intermediate to advanced level of GIS skills.  Using the Grid Garage tools in ArcGIS ModelBuilder requires skills in the use of the ArcGIS ModelBuilder tool.
+
+In this manual we refer to all digital spatially referenced data as ‘geodata’, for a full list of commonly used terms and their definitions see [[Glossary of terms|Glossary of terms]].
 
 _**[[>>> NEXT PAGE >>>|Using the Grid Garage Tools]]**_
