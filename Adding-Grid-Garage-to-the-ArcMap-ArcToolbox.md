@@ -1,4 +1,6 @@
-In ArcMap or ArcCatalog add the Toolox window by selecting the Toolbox icon shown in the figure below.
+First download and unzip the Grid Garage Toolbox and sample data by following the links on the [GitHub home page](https://nsw-oeh-ems-kst.github.io).
+
+Then in ArcMap add the Toolox window by selecting the Toolbox icon shown in the figure below.
 
 ![Adding the ArcGIS Toolbox](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_ToolBox01.JPG)
 
