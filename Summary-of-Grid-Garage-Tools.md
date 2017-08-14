@@ -36,19 +36,14 @@ Note that this tool compares the extent, or the bounding rectangle, of the two g
 10. The _[[Geodata > Select|Geodata Tools Select]]_ tool allows you to build a new geodata input table by browsing to and manually selecting individual geodata items to include in the table. The tool will not search sub-folders like the _Geodata > Search_ tool does.
 
 ### [[Metadata Tools|Metadata Tools]]
-1. The _[[Metadata > Audit|MetadataTools Audit]]_ tool...
 
-2. The _[[Metadata > Create Tips Table|Metadata Tools Create Tips]]_ tool...
+1. The _[[Metadata > Create Tips Table|Metadata Tools Create Tips]]_ tool is a custom tool used to generate a table that contains all the fields you want to be included in the MCAS-S TIP file. This is the first step in generating the TIP metadata files for all the rasters in your MCAS-S datapack (stack of aligned rasters).
 
-3. The _[[Metadata > Export Metadata|Metadata Tools Export Metadata]]_ tool...
+2. The _[[Metadata > Export Metadata|Metadata Tools Export Metadata]]_ tool is used to export GIS metadata to an XML and HTML file format. For more detailed information see the [ESRI Help documentation for this tool]( http://desktop.arcgis.com/en/arcmap/Latest/tools/conversion-toolbox/export-metadata.htm).  If geodata only has metadata in ArcGIS, i.e. not on an online metadata portal, then you can use this tool to generate a HTML metadata file which you can link to using the MCAS-S TIP file.
 
-4. The _[[Metadata > Export tips|Metadata Tools Export tips]]_ tool...
+3. The _[[Metadata > Export tips|Metadata Tools Export tips]]_ tool is used to generate the MCAS-S TIP text files once you have finished building the ‘Tips Table’ using the _[[Metadata > Create Tips Table|Metadata-Tools-Create Tips]]_ tool.
 
-5. The _[[Metadata > Get IAR ID from XML|Metadata Tools Get IAR ID from XML]]_ tool...
-
-6. The _[[Metadata > Import Metadata|Metadata Tools Import Metadata]]_ tool...
-
-7. The _[[Metadata > Import Tip Files to Table|Metadata Tools Import Tip Files to Table]]_ tool...
+4. The _[[Metadata > Import Tip Files to Table|Metadata Tools Import Tip Files to Table]]_ tool allows you generate a ‘Tips Table’ from existing MCAS-S TIP files.  You can then modify the Tips Table by updating field values and/or adding new fields, and then export out (generate new) MCAS-S TIP files using the _[[Metadata > Export Tips|Metadata Tools Export Tips]]_ tool.
 
 ### [[Raster Tools|Raster Tools]]
 1. The _[[Raster > Aggregate|Raster Tools Aggregate]]_ tool is used to generate reduced-resolution versions of rasters, that is, from small to larger pixels. Each output cell contains the Sum, Minimum, Maximum, Mean, or Median of the input cells that are encompassed by the extent of that cell. The tool uses the standard ArcGIS ‘Aggregate (Spatial Analysis)’ tool. For more detailed help see [ESRI Help for the ‘Aggregate (Spatial Analyst)’ tool](http://desktop.arcgis.com/en/arcmap/latest/tools/spatial-analyst-toolbox/aggregate.htm).
