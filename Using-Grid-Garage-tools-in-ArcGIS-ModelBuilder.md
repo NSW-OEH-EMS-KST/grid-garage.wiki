@@ -13,3 +13,5 @@ The model shown in the figure above illustrates an example of a custom model bui
 Other standard ArcGIS tools can also be used in combination with the Grid Garage tools. The ‘Table Select’ ArcGIS tool is used in this example model to select a subset of the geodata items, based on their data type and projection, before being fed into the _Raster>Clip_ Grid Garage tool.
 
 We recommend that if you’re generating multiple (intermediate) geodata outputs in your model, e.g. a _Raster > Clip_ output followed by a _Raster > Resample_ output, then you should specify a different ‘Result Workspace’ for each one. This also makes it easier to validate the outputs from each tool and de-bug if things go wrong. 
+
+_**[[>>> NEXT PAGE >>>|Tutorials]]**_
