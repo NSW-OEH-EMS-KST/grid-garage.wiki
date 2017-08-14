@@ -8,4 +8,4 @@ The Grid Garage tools are written in [Python programming language](http://deskto
     5. [[Setting up the Geoprocessing Environment|Setting up the Geoprocessing Environment]]
     6. [[Issues and undocumented features|Issues and undocumented features]]
 
-_**[[>>> NEXT PAGE >>>|Issues and undocumented features]]**_
+_**[[>>> NEXT PAGE >>>|Adding Grid Garage to the ArcMap ArcToolbox]]**_
