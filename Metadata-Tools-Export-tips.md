@@ -1,4 +1,5 @@
 Once you have finished building the ‘Tips Table’ using the _[[Metadata > Create Tips Table|Metadata-Tools-Create Tips]]_ tool you can use this tool to generate the MCAS-S TIP text files.
+
 ### User Inputs
 ***
 
