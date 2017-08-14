@@ -11,6 +11,8 @@ If you are still having problems running the tools please report the issue on th
 
 To help us diagnose and fix any bugs could you please send the ‘gg3.log’ file, the location of which is reported in the ‘Results’ window (see Figure X below). Access the Results window by selecting the ‘Geoprocessing > Results’ menu item in ArcMap.
 
+![Grid Garage debug file location](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_DebugFile.JPG)
+
 **_Figure X. Location of the ‘gg3.log’ file is reported in the Results window._**
 
 _**[[>>> NEXT PAGE >>>|Using Grid Garage tools in ArcGIS ModelBuilder]]**_
