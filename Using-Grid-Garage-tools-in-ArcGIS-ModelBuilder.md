@@ -6,7 +6,7 @@ Each Grid Garage tool requires an input table containing a field (called ‘geod
 
 _Figure X. Example model._
 
-<img align="left" src="https://github.com/NSW-OEH-EMS-KST/grid-garage-3/blob/master/img/ggf10.png">
+<img align="left" src="https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_ModelBuilder.png">
 
 Figure X illustrates an example of a custom model built in ArcGIS ModelBuilder that utilises three of the Grid Garage tools. The first tool _Geodata>Search_ creates the Results Table listing all the geodata found in the ‘Workspace to Search’ path.  This table then feeds straight into the _Geodata>Describe_ tool which generates a Results Table reporting on many of the geodata attributes including projection type.  The ArcGIS ‘Table Select’ tool (a standard ArcGIS tool) then selects only those geodata items that are ‘raster’ data and are in ‘MGA Z56’ projection.  These selected data items are then fed into the _Raster>Clip_ Grid Garage tool which clips out a subset of the data based on the ‘Polygon feature to clip by’ which is a polygon feature class defining the project study area.
 
