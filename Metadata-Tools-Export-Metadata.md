@@ -1,4 +1,4 @@
-This tool is used to export GIS metadata to an XML and HTML file format. For more detailed information see the [ESRI Help documentation for this tool]( http://desktop.arcgis.com/en/arcmap/Latest/tools/conversion-toolbox/export-metadata.htm).
+This tool is used to export GIS metadata to an XML and HTML file format. For more detailed information see the [ESRI Help documentation for this tool]( http://desktop.arcgis.com/en/arcmap/Latest/tools/conversion-toolbox/export-metadata.htm).  If geodata only has metadata in ArcGIS, i.e. not on an online metadata portal, then you can use this tool to generate a HTML metadata file which you can link to using the MCAS-S TIP file.
 
 ### User Inputs
 ***
