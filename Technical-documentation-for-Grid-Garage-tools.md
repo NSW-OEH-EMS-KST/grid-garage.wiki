@@ -1,6 +1,5 @@
-EMPTY
+Technical documentation for each of the Grid Garage Tools. The tools are grouped into the following four tool boxes:
 
-Chapters include:
 1. [[Feature Tools|Feature Tools]]
 2. [[Geodata Tools|Geodata Tools]]
 3. [[Metadata Tools|Metadata Tools]]
