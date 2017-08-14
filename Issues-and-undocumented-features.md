@@ -7,12 +7,12 @@ _Figure X. Fail table generated when the ‘Geodata > Copy’ tool could not cop
 
 We have also found that sometimes when a tool crashes or causes fatal errors one solution is to create a new ArcMap project (mxd) and try the operation again. Or just close ArcGIS down and re-open the project before trying again.
 
-If you are still having problems running the tools please report the issue on the [Grid Garage GitHub Issues page](https://github.com/NSW-OEH-EMS-KST/grid-garage/issues), note that you will need to [create a GitHub account](https://github.com/join) to do this, or alternatively report it to Tom Barrett via email (tom.barrett@environment.nsw.gov.au).
-
-To help us diagnose and fix any bugs could you please send the ‘gg3.log’ file, the location of which is reported in the ‘Results’ window (see Figure X below). Access the Results window by selecting the ‘Geoprocessing > Results’ menu item in ArcMap.
+To help us diagnose and fix any bugs could you please send the ‘gg3.log’ file, the location of which is reported in the ‘Results’ window (see Figure below). You can access the Results window by selecting the ‘Geoprocessing > Results’ menu item in ArcMap.
 
 ![Grid Garage debug file location](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_DebugFile.JPG)
 
-**_Figure X. Location of the ‘gg3.log’ file is reported in the Results window._**
+**_Location of the debug file is reported in the Results window._**
+
+If you are still having problems running the tools please report the issue on the [Grid Garage GitHub Issues page](https://github.com/NSW-OEH-EMS-KST/grid-garage/issues), note that you will need to [create a GitHub account](https://github.com/join) to do this, or alternatively report it to Tom Barrett via email (tom.barrett@environment.nsw.gov.au).
 
 _**[[>>> NEXT PAGE >>>|Using Grid Garage tools in ArcGIS ModelBuilder]]**_
