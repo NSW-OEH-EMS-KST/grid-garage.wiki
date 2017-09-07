@@ -3,7 +3,7 @@ This tool allows you to build a new geodata input table by browsing to and manua
 ### User Inputs
 ***
 
-**Select Geodata:** Use the folder icon to browse to the geodata you want to include in the new items table.
+**Select Geodata:** Use the folder icon to browse to the geodata you want to include in the new results table, which can then be used as an input table for any of the other Grid Garage Tools.
 
 **Output Workspace:** This is the location for the Grid Garage results table that contains the list of geodata found in the locations you specified in ‘Workspaces to Search’.
 
