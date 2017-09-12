@@ -1,4 +1,4 @@
-First download and unzip the Grid Garage Toolbox and sample data by following the links on the [GitHub home page](https://nsw-oeh-ems-kst.github.io).
+First download and unzip the Grid Garage Toolbox and sample data by following the links on the [KST Github home page](https://nsw-oeh-ems-kst.github.io) or on the (OEH Data Portal](http://data.environment.nsw.gov.au/dataset/grid-garage-arcgis-toolbox).
 
 Then in ArcMap add the Toolox window by selecting the Toolbox icon shown in the figure below.
 
