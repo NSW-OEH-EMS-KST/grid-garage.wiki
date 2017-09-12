@@ -10,6 +10,6 @@ ArcGIS, ArcInfo, ArcSDE, ArcCatalog, ArcEditor, ArcMap, ArcToolbox, ArcPress, Ar
 
 The title page image “P1010154” is by mtneer_man, sourced on [www.flickr.com](www.flickr.com), made available under [Creative Commons V2.0 licence](https://creativecommons.org/licenses/by-nd/2.0/legalcode) and modified by Tom Barrett (cropped with material texture applied).
 
-**Contact:**  If you have any queries relating to the Grid Garage tools please [email Tom Barrett](mailto:tom.barrett@environment.nsw.gov.au?subject=[Subject])	
+**Contact:**  If you have any queries relating to the Grid Garage tools please [email Tom Barrett](mailto:tom.barrett@environment.nsw.gov.au?subject=Grid Garage from Github Wiki)	
 
 _**[[>>> NEXT PAGE >>>|Acknowledgements]]**_
