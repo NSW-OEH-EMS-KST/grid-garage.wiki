@@ -13,6 +13,6 @@ To help us diagnose and fix any bugs could you please send the ‘gg3.log’ fil
 
 **_Location of the debug file is reported in the Results window._**
 
-If you are still having problems running the tools please report the issue on the [Grid Garage GitHub Issues page](https://github.com/NSW-OEH-EMS-KST/grid-garage/issues), note that you will need to [create a GitHub account](https://github.com/join) to do this, or alternatively report it to Tom Barrett via email (tom.barrett@environment.nsw.gov.au).
+If you are still having problems running the tools please report the issue on the [Grid Garage GitHub Issues page](https://github.com/NSW-OEH-EMS-KST/grid-garage/issues), note that you will need to [create a GitHub account](https://github.com/join) to do this, or alternatively [email Tom Barrett](mailto:tom.barrett@environment.nsw.gov.au?subject=Grid_Garage_problem)
 
 _**[[>>> NEXT PAGE >>>|Using Grid Garage tools in ArcGIS ModelBuilder]]**_
