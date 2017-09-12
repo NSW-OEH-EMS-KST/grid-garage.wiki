@@ -4,7 +4,7 @@ The OEH ArcGIS Grid Garage Toolbox (Grid Garage) will help you undertake repetit
 [ABARES MCAS-S home page](http://www.agriculture.gov.au/abares/aclump/multi-criteria-analysis/).
 
 Grid Garage contains over thirty tools designed to save you time by batch processing repetitive GIS tasks as well diagnosing problems with data, capturing a record of processing step and any errors encountered.
-Grid Garage provides tools that function using a list based approach to batch processing where both inputs and outputs are specified in tables to enable selective batch processing and detailed result reporting. In many cases the tools simply extend the functionality of standard ArcGIS tools, providing some or all of the inputs required by these tools via the input table to enable batch processing on a 'per item' basis. This approach differs slightly from normal batch processing in ArcGIS, instead of manually selecting single items or a folder on which to apply a tool or model you provide a table listing target datasets.
+Grid Garage provides tools that function using a list based approach to batch processing where both inputs and outputs are specified in tables to enable selective batch processing and detailed result reporting. In many cases the tools simply extend the functionality of standard ArcGIS tools, providing some or all of the inputs required by these tools via the input table to enable batch processing on a 'per item' basis. This approach differs slightly from normal batch processing in ArcGIS; instead of manually selecting single items or a folder on which to apply a tool or model you provide a table listing target datasets and tool parameters..
 
 In summary the Grid Garage allows you to:
 * List, describe and manage very large volumes of geodata.
