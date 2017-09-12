@@ -1,6 +1,6 @@
 All Grid Garage tools use the same method to batch process multiple geodata inputs.
 
-Each Grid Garage tool requires you to specify an input table (the Results table containing the list of geodata you want processed) and an output table name and location, as shown in the figure below.
+Each Grid Garage tool requires you to specify an input table (commonly the Results table output from a previous tool) containing the list of geodata you want processed and an output table name and location, as shown in the figure below.
 
 ![How GG works](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_HowItWorks.JPG) 
 
