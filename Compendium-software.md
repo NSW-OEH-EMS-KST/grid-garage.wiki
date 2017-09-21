@@ -8,17 +8,17 @@ The following figure shows an example of a means-to-end diagram built with the C
 
 ![Example of a means-to-end diagram built using Compendium](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_wiki_Compendium_01.JPG)
 
-If you double-click on the first criteria 'Water balance' then you can see the sub-model shown in the following figure.
+If you double-click on the first criteria 'Water balance' then you can see the sub-model shown in the following figure. Then if you also double-click on the 'What's the story' node you can see an explanation.
 
 ![Sub-model for water balance](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_wiki_Compendium_02.JPG)
 
-Then if you double-click on the 'What's the story' node you can see an explanation, as follows.
+If you double-click on the 'Evidence' list node it brings up a table with a list of reference documents.
 
-![What's the story](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_wiki_Compendium_03.JPG)
+![Evidence](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_wiki_Compendium_03.JPG)
 
-If you double-click on the 'Evidence' list node it brings up a table with a list of reference documents. You can then open them, such as the PDF of a scientific paper below.
+You can then open them, such as the PDF of a scientific paper below.
 
-![Evidence](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_wiki_Compendium_04.JPG)
+![PDF](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_wiki_Compendium_04.JPG)
 
 If you double-click on the 'Classify' Notes node it brings up a window with the classes and the Prescott index cut-offs for each class (this can also be exported from MCAS-S when you're building the model).
 
