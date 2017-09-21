@@ -16,7 +16,7 @@ If you double-click on the 'Evidence' list node it brings up a table with a list
 
 ![Evidence](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_wiki_Compendium_03.JPG)
 
-You can then open them, such as the PDF of a scientific paper below.
+You can then open them, such as this PDF of a scientific paper that describes the method used to calculate the Prescott Index.
 
 ![PDF](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_wiki_Compendium_04.JPG)
 
@@ -35,7 +35,7 @@ _**Below are instructions for the install of Compendium 2 Beta 1:**_
 It is recommended to install into C:\PROGRAM FILES\COMPENDIUM, rather than C:\PROGRAM FILES(x86)\COMPENDIUM.
 
 During the install, when you see a screen with the title 'NOTES ON JAVA' .. DO NOT INSTALL JAVA! UNTICK THE BOX BELOW.
-Compendium assumes Java is not installed, but installs an old version. Most PC’s already have Java installed, and if not, the latest Java edition can be installed from java.com.
+Compendium assumes Java is not installed and installs an old version. Most PC’s already have Java installed, and if not, the latest Java edition can be installed from java.com.
 
 **Step 2. Install the patch**
 
