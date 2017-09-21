@@ -30,19 +30,24 @@ There are several different versions of Compendium available. We recommend you i
 
 _**Below are instructions for the install of Compendium 2 Beta 1:**_
 
-**Step 1.** First up choose the installation folder. It is recommended to install into C:\PROGRAM FILES\COMPENDIUM, rather than C:\PROGRAM FILES(x86)\COMPENDIUM.
+**Step 1. Choose the installation folder**
+
+It is recommended to install into C:\PROGRAM FILES\COMPENDIUM, rather than C:\PROGRAM FILES(x86)\COMPENDIUM.
 
 During the install, when you see a screen with the title 'NOTES ON JAVA' .. DO NOT INSTALL JAVA! UNTICK THE BOX BELOW.
 Compendium assumes Java is not installed, but installs an old version. Most PC’s already have Java installed, and if not, the latest Java edition can be installed from java.com.
 
-**Step 2.** Install the patch
-Once Compendium has been installed, download the patch from the same web address (which comes in a zip file). There are two files in the zip and they need to be extracted and copied into the System\lib your Compendium installation folder. For example: C:\Program Files\Compendium\System\Lib
+**Step 2. Install the patch**
+
+Once Compendium has been installed, download the patch from the same web address (which comes in a zip file). There are two files in the zip and they need to be extracted and copied into the System\lib your Compendium installation folder. 
+
+For example: C:\Program Files\Compendium\System\Lib
 
 Replace the compendium.jar and the compendiumcore.jar found in this folder with the contents of the zip file.
 
 Now you should be able to launch Compendium.
 
-**Step 3.** Adding the MCAS-S Stencil
+**Step 3. Adding the MCAS-S Stencil**
 
 To create the customised means-to-end diagrams using the MCAS-S icons you need to download [this zipped up stencil folder](https://environmentnswgov-my.sharepoint.com/personal/tom_barrett_environment_nsw_gov_au/_layouts/15/guestaccess.aspx?docid=121786a9d683549b1899b3b243af02662&authkey=AU9WX9lYcdh4XQdffJxK63k). Then unzip the 'MCASS_Project' folder into the following path: C:\Program Files\Compendium\System\resources\Stencils\.
 
