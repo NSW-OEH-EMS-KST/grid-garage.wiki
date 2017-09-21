@@ -62,9 +62,11 @@
         17. [[Tweak Values|Raster Tools Tweak Values]]
         18. [[Values at Points|Raster Tools Values at Points]]
 
-7. [[Other tips|Other tips]]
+7. [[Building 'means-to-end' diagrams with Compendium|Compendium software]]
 
-8. [[Glossary of terms|Glossary of terms]]
+8. [[Other tips|Other tips]]
 
-9. [[Known issues|Known issues]]
+9. [[Glossary of terms|Glossary of terms]]
+
+10. [[Known issues|Known issues]]
 
