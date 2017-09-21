@@ -22,13 +22,14 @@ If you double-click on the 'Evidence' list node it brings up a table with a list
 
 If you double-click on the 'Classify' Notes node it brings up a window with the classes and the Prescott index cut-offs for each class (this can also be exported from MCAS-S when you're building the model).
 
-![Evidence](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_wiki_Compendium_05.JPG)
+![Classify](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_wiki_Compendium_05.JPG)
 
 ### Installing the Compendium Software
 
 There are several different versions of Compendium available. We recommend you install Compendium 2.0 beta as it is meant to be the most stable. To install Compendium, go to [http://hereticsguidebooks.com/software/](http://hereticsguidebooks.com/software/) and find the Compendium 2.0 beta section.
 
 _**Below are instructions for the install of Compendium 2 Beta 1:**_
+
 **Step 1.** First up choose the installation folder. It is recommended to install into C:\PROGRAM FILES\COMPENDIUM, rather than C:\PROGRAM FILES(x86)\COMPENDIUM.
 
 During the install, when you see a screen with the title 'NOTES ON JAVA' .. DO NOT INSTALL JAVA! UNTICK THE BOX BELOW.
@@ -40,3 +41,18 @@ Once Compendium has been installed, download the patch from the same web address
 Replace the compendium.jar and the compendiumcore.jar found in this folder with the contents of the zip file.
 
 Now you should be able to launch Compendium.
+
+**Step 3.** Adding the MCAS-S Stencil
+
+To create the customised means-to-end diagrams using the MCAS-S icons you need to download [this zipped up stencil folder](https://environmentnswgov-my.sharepoint.com/personal/tom_barrett_environment_nsw_gov_au/_layouts/15/guestaccess.aspx?docid=121786a9d683549b1899b3b243af02662&authkey=AU9WX9lYcdh4XQdffJxK63k). Then unzip the 'MCASS_Project' folder into the following path: C:\Program Files\Compendium\System\resources\Stencils\.
+
+Make sure you specify the correct path when unzipping (see below).
+
+![Unzipping the MCAS-S Stencil folder](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_wiki_Compendium_06.JPG)
+
+When you next open Compendium the stencil will be available when you select the following menu item: 'Tools > Open Stencil > MCASS_Project'.
+
+The MCAS-S Compendium stencil is shown in the following figure. If you drag and drop the first icon into the work area it will create a 'map' node that contains an example of an MCAS-S means-to-end diagram (shown below).
+
+![Unzipping the MCAS-S Stencil folder](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_wiki_Compendium_07.JPG)
+
