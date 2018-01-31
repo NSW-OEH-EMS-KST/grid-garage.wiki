@@ -49,7 +49,7 @@ Now you should be able to launch Compendium.
 
 **Step 3. Adding the MCAS-S Stencil**
 
-To create the customised means-to-end diagrams using the MCAS-S icons you need to download [this zipped up stencil folder](https://environmentnswgov-my.sharepoint.com/personal/tom_barrett_environment_nsw_gov_au/_layouts/15/guestaccess.aspx?docid=121786a9d683549b1899b3b243af02662&authkey=AU9WX9lYcdh4XQdffJxK63k). Then unzip the 'MCASS_Project' folder into the following path: C:\Program Files\Compendium\System\resources\Stencils\.
+To create the customised means-to-end diagrams using the MCAS-S icons you need to download [this zipped up stencil folder](https://cloudstor.aarnet.edu.au/plus/s/qUplLQ4qJFonSdT). Then unzip the 'MCASS_Project' folder into the following path: C:\Program Files\Compendium\System\resources\Stencils\.
 
 Make sure you specify the correct path when unzipping (see below).
 
