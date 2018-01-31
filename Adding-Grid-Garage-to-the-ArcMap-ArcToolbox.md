@@ -1,4 +1,9 @@
-First download and unzip the Grid Garage Toolbox and sample data by following the links on the [KST Github home page](https://nsw-oeh-ems-kst.github.io) or on the [OEH Data Portal](http://data.environment.nsw.gov.au/dataset/grid-garage-arcgis-toolbox).
+First create a new folder on your computer or network and then download and unzip the Grid Garage Toolbox and sample data by following the links on the [OEH Data Portal](http://data.environment.nsw.gov.au/dataset/grid-garage-arcgis-toolbox) or in the table below. There is a folder in each zip file that contains all the necessary files.
+
+| Files | Link  | Notes |
+| --- | --- | --- |
+| Grid Garage ArcGIS Toolbox | [Grid Garage v3.1.2 Release](https://github.com/NSW-OEH-EMS-KST/grid-garage/releases/latest)| Version 3.1 introduced the Metadata tools that can by used to generate MCAS-S TIP files. |
+| The Sample Data for use in tutorials | [Sample Data v1.0.2 Release](https://github.com/NSW-OEH-EMS-KST/grid-garage-sample-data/releases/latest) | |
 
 Then in ArcMap add the Toolox window by selecting the Toolbox icon shown in the figure below.
 
