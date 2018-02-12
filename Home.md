@@ -4,8 +4,8 @@ _**Welcome to the Grid Garage Wiki and User Guide!**_
 
 The OEH ArcGIS Grid Garage Toolbox (Grid Garage) is an ArcGIS toolbox with 36 tools to help manage and manipulate spatial data. It automates repetitive and time-consuming GIS processing tasks, saving time and money. Developed by the NSW Office of Environment and Heritage the tools are especially useful for GIS-users who manage and manipulate large amounts of spatial data including: 
 
-* vector data, such as polygon data, and 
-* aster data, such as digital elevation models, satellite imagery and climate data.
+* Vector data, such as polygon data, and 
+* Raster data, such as digital elevation models, satellite imagery and climate data.
 
 Grid Garage has been developed to standardise data inputs used in spatial modelling tools such as those used to study the impact of climate change, and the [Multi-criteria Analysis Shell for Decision Support (MCAS-S) tool](http://www.agriculture.gov.au/abares/aclump/multi-criteria-analysis/). The tools can be used as stand alone or in combination using [[ArcGIS ModelBuilder|Using Grid Garage tools in ArcGIS ModelBuilder]].
 
