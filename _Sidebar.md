@@ -1,7 +1,5 @@
 [[Home|Home]]
 
-[[Acknowledgements|Acknowledgements]]
-
 1. [[Why use the Grid Garage Toobox?|Why use the Grid Garage Toolbox?]]
 
 2. [[Using the Grid Garage Tools|Using the Grid Garage Tools]]
@@ -70,3 +68,4 @@
 
 10. [[Known issues|Known issues]]
 
+11. [[Acknowledgements|Acknowledgements]]
