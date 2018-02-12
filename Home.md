@@ -21,4 +21,4 @@ The title page image “P1010154” is by mtneer_man, sourced on [www.flickr.com
 
 **Grid Garage Mail List:**  If you'd like updates on new Grid Garage developments and bug fixes please [email Tom Barrett](mailto:tom.barrett@environment.nsw.gov.au?subject=Grid_Garage_AddToMailList)	
 
-_**[[>>> NEXT PAGE >>>|Acknowledgements]]**_
+_**[[>>> NEXT PAGE >>>|Why use the Grid Garage Toolbox?]]**_
