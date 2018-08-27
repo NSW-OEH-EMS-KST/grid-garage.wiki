@@ -1,4 +1,4 @@
-![GG User Manual Title Page](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/gg01_front.JPG)
+![GG User Manual Title Page](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/gg01_front_03.JPG)
 
 _**Welcome to the Grid Garage Wiki and User Guide!**_
 
