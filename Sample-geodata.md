@@ -1,4 +1,4 @@
-All tutorials will use the sample geodata provided with Grid Garage which can be downloaded from the [Grid Garage Home Page](https://nsw-oeh-ems-kst.github.io/). Below is a list of the geodata provided.
+All tutorials use the following sample geodata: [Sample Data v1.0.2 Release](https://github.com/NSW-OEH-EMS-KST/grid-garage-sample-data/releases/latest). Below is a list of the geodata included in this zip file.
 
 In order to test the different tools the geodata are in different projections and the raster geodata provide examples of different pixel types and cell sizes.
 
