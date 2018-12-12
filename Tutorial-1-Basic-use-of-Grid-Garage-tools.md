@@ -1,6 +1,6 @@
 This tutorial will teach you how to find and describe geodata. This produces a single table as an output which makes selecting data for subsequent processing by other Grid Garage tools (and tutorials) much easier.
 
-**Step 1:** Download and unzip the Grid Garage Toolbox and sample data by following the links on the [GitHub home page](https://nsw-oeh-ems-kst.github.io).
+**Step 1:** Download and unzip the [[Grid Garage Toolbox and sample data|Adding Grid Garage to the ArcMap ArcToolbox]] onto your hard drive into a folder that you have read and write access to.
 
 **Step 2:** Open the ArcMap project (for ArcGIS 10.4 or 10.1/2) in the sample data folder.  You can view the sample data in the map window.
 
