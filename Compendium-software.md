@@ -26,7 +26,7 @@ If you double-click on the 'Classify' Notes node it brings up a window with the 
 
 ### Installing the Compendium Software
 
-There are several different versions of Compendium available. We recommend you install Compendium 2.0 beta as it is meant to be the most stable. To install Compendium, go to [http://hereticsguidebooks.com/software/](http://hereticsguidebooks.com/software/) and find the Compendium 2.0 beta section.
+There are several different versions of Compendium available. We recommend you install Compendium 2.0 beta as it is meant to be the most stable. To install Compendium, go to [http://hereticsguidebooks.com/software/](http://hereticsguidebooks.com/software/) and find the Compendium 2.0 beta section. It can also be downloaded from [Compendium Institute web page](http://compendium.open.ac.uk/download/downloadresearch.htm).
 
 _**Below are instructions for the install of Compendium 2 Beta 1:**_
 
