@@ -58,7 +58,7 @@ Now you should be able to launch Compendium.
 
 **Step 4. Adding the MCAS-S Stencil**
 
-To create the customised means-to-end diagrams using the MCAS-S icons you need to download [this zipped up stencil folder](https://cloudstor.aarnet.edu.au/plus/s/qUplLQ4qJFonSdT). Then unzip the 'MCASS_Project' folder into the following path: C:\Program Files\Compendium\System\resources\Stencils\.
+To create the customised means-to-end diagrams using the MCAS-S icons you need to download [this zipped up stencil folder](https://cloudstor.aarnet.edu.au/plus/s/qUplLQ4qJFonSdT). Then unzip the 'MCASS_Project' folder into the following path: C:\Program Files (x86)\Compendium\System\resources\Stencils\.
 
 Make sure you specify the correct path when unzipping (see below).
 
