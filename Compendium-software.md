@@ -26,6 +26,7 @@ If you double-click on the 'Classify' Notes node it brings up a window with the 
 
 ![Classify](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_wiki_Compendium_05.JPG)
 
+# Installing the Compendium Software
 ### Installing the Compendium Software
 
 *Note: When following hot-links use right-mouse-click and 'Open link in new tab'*
