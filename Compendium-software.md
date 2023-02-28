@@ -26,7 +26,7 @@ If you double-click on the 'Classify' Notes node it brings up a window with the 
 
 ### Installing the Compendium Software
 
-There are several different versions of Compendium available. We recommend you install Compendium 2.0 beta as it is meant to be the most stable. To install Compendium, go to [http://hereticsguidebooks.com/software/](http://hereticsguidebooks.com/software/) and find the Compendium 2.0 beta section. It can also be downloaded from [Compendium Institute web page](http://compendium.open.ac.uk/download/downloadresearch.htm).
+There are several different versions of Compendium available. We recommend you install Compendium 2.0 beta as it is meant to be the most stable. To install Compendium, go to [http://projects.buckinghamshum.net/compendiuminstitute/download/downloadresearch.htm](http://projects.buckinghamshum.net/compendiuminstitute/download/downloadresearch.htm).
 
 _**Below are instructions for the install of Compendium 2 Beta 1:**_
 
@@ -39,7 +39,7 @@ Compendium assumes Java is not installed and installs an old version. Most PC’
 
 **Step 2. Install the patch**
 
-Once Compendium has been installed, download the patch from the same web address (which comes in a zip file). There are two files in the zip and they need to be extracted and copied into the System\lib your Compendium installation folder. 
+Once Compendium has been installed, download the patch from the [same web address](http://projects.buckinghamshum.net/compendiuminstitute/download/downloadresearch.htm) (which comes in a zip file). There are two files in the zip and they need to be extracted and copied into the System\lib your Compendium installation folder. 
 
 For example: C:\Program Files\Compendium\System\Lib
 
