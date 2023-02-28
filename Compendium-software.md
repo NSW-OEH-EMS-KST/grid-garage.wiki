@@ -26,6 +26,7 @@ If you double-click on the 'Classify' Notes node it brings up a window with the 
 
 ### Installing the Compendium Software
 
+*Note: When following hot-links use right-mouse-click and 'Open link in new tab'*
 There are several different versions of Compendium available. We recommend you install Compendium 2.0 beta as it is meant to be the most stable. To install Compendium, go to [http://projects.buckinghamshum.net/compendiuminstitute/download/downloadresearch.htm](http://projects.buckinghamshum.net/compendiuminstitute/download/downloadresearch.htm).
 
 _**Below are instructions for the install of Compendium 2 Beta 1:**_
