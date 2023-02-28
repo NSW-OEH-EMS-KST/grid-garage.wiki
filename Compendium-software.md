@@ -1,5 +1,7 @@
 ## Building 'means-to-end' diagrams with Compendium Software
 
+*[Jump to Installing Compendium](#-Installing-the-Compendium-Software)*
+
 Means-to-end diagrams are a tool to help you plan and conceptualise how you will use MCAS-S to address a spatial problem. It also helps you identify which criteria need to be considered in the multi-criteria analysis (MCA) model and what types of input data will be needed to model those criteria.  The following is an example of a simple means-to-end diagram from the MCAS-S user guide to model 'where' soils are most at risk of degradation.
 
 ![Example of a means-to-end diagram (from the MCAS-S user guide)](https://github.com/NSW-OEH-EMS-KST/grid-garage/blob/master/img/GG_wiki_means-to-end.JPG)
