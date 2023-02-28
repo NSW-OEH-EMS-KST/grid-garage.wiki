@@ -30,9 +30,7 @@ There are several different versions of Compendium available. We recommend you i
 
 _**Below are instructions for the install of Compendium 2 Beta 1:**_
 
-**Step 1. Choose the installation folder**
-
-It is recommended to install into C:\PROGRAM FILES\COMPENDIUM, rather than C:\PROGRAM FILES(x86)\COMPENDIUM.
+**Step 1. Install Compendium 2.0**
 
 During the install, when you see a screen with the title 'NOTES ON JAVA' .. DO NOT INSTALL JAVA! UNTICK THE BOX BELOW.
 Compendium assumes Java is not installed and installs an old version. Most PC’s already have Java installed, and if not, the latest Java edition can be installed from [java.com](java.com).
