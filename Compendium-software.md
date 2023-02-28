@@ -39,13 +39,19 @@ Compendium assumes Java is not installed and installs an old version. Most PC’
 
 Once Compendium has been installed, download the patch from the [same web address](http://projects.buckinghamshum.net/compendiuminstitute/download/downloadresearch.htm) (which comes in a zip file). There are two files in the zip and they need to be extracted and copied into the System\lib your Compendium installation folder. 
 
-For example: C:\Program Files\Compendium\System\Lib
+For example: C:\Program Files (x86)\Compendium\System\Lib
 
 Replace the compendium.jar and the compendiumcore.jar found in this folder with the contents of the zip file.
 
 Now you should be able to launch Compendium.
 
-**Step 3. Adding the MCAS-S Stencil**
+
+**Step 3. Create a login name and default project**
+
+[There are instructions here](http://projects.buckinghamshum.net/compendiuminstitute/download/software/Compendium_QuickStart-Windows.pdf) on how to launch Compendium for the first time. 
+
+
+**Step 4. Adding the MCAS-S Stencil**
 
 To create the customised means-to-end diagrams using the MCAS-S icons you need to download [this zipped up stencil folder](https://cloudstor.aarnet.edu.au/plus/s/qUplLQ4qJFonSdT). Then unzip the 'MCASS_Project' folder into the following path: C:\Program Files\Compendium\System\resources\Stencils\.
 
